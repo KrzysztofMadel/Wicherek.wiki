@@ -2,7 +2,7 @@
 
 Wiesław Schier, _ABC Miniaturowego lotnictwa_, WKiŁ, Warszawa 1977.
 
-![](https://github.com/KrzysztofMadel/Wicherek/blob/main/wicherek.jpg)
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/wicherek.png)
 
 
 WICHEREK to bardzo prosty, ale prawdziwy miniaturowy samolot. Ma ładną, zgrabną, miłą dla oka sylwetkę, podobny jest do prawdziwego samolotu sportowego. Łatwo go można zbudować. Do budowy potrzebne są minimalne umiejętności oraz najprostsze narzędzia — takie, jakie znajdują się w każdym domu — oraz najzwyklejsze, wszędzie dostępne, krajowe materiały.
@@ -60,29 +60,8 @@ Możliwości te przedstawione są na rysunku 8.3, a podstawowe dane techniczne c
 
 Tablica 8.1. Podstawowe dane techniczne modeli typu WICHEREK
 
-Wersja modelu	
-Pojemność silnika
-napędowego [cm³]
-Cięciwa
-skrzydła
-l
-[mm]
-Rozpiętość
-modelu
-B
-[mm]
-Powierzchnia
-całkowita
-S+S
-[dm²]
-Długość
-modelu
-L
-[mm]
-Średni ciężar
-bez wyposa-
-żenia
-[G]
+| Wersja modelu | Pojemność silnika napędowego (cm³) | Cięciwa skrzydła l (mm) | Rozpiętość modelu B (mm) | Powierzchnia całkowita S+S (dm²) | Długość modelu L (mm) | Średni ciężar bez wyposażenia (G) |
+| ------ | ------ | ------ | ------ | ------ | ------ | ------ |
 S
 T
 W

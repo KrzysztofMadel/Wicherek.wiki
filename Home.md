@@ -111,7 +111,7 @@ Poszczególne wersje WICHERKA, poczynając od wersji 5. a kończąc na wersji 50
 Tablica 8.2 umożliwi dobranie właściwych materiałów do wszystkich wersji WICHERKA.
 
 
-Tablica 8.2. Zastosowanie materiałów w konstrukcji modeli typu WICHEREK
+> Tablica 8.2. Zastosowanie materiałów w konstrukcji modeli typu WICHEREK
 
 Materiał
 Zespół
@@ -221,14 +221,15 @@ Blacha dural.
 [mm]	golenie podwozia	0,5—0,8	0,8—1,0	1,0—1,2	1,2—1,5	1,5—2,0	
 szprychy rowe-
 rowe 6 szt.
-* Zamiast dykty można stosować deseczki drewniane, tekturę, preszpan lub inne podobne materiały zastępcze.
+
+> \* Zamiast dykty można stosować deseczki drewniane, tekturę, preszpan lub inne podobne materiały zastępcze.
 
 
 Jak widzimy, do budowy modeli wystarczą najzwyklejsze krajowe materiały, listwy sosnowe, sklejka, druty. Ich kompletowanie nie powinno być zbyt kłopotliwe.
 
 Do budowy poszczególnych wersji modelu potrzebne są następujące ilości podstawowych materiałów:
 
-WICHEREK 5
+#### WICHEREK 5
 
 * listwy sosnowe 2x2 mm — 8 m
 * 5x2 mm — 3 m
@@ -239,7 +240,7 @@ WICHEREK 5
 * albo szprychy rowerowe — 2 szt.
 * bibułka albo papier japoński — 3 ark.
 
-WICHEREK 10
+#### WICHEREK 10
 
 * listewki sosnowe 3x3 mm — 10 m
 * 5x3 mm — 5 m
@@ -250,7 +251,7 @@ WICHEREK 10
 * albo szprychy rowerowe — 2 szt.
 * bibułka lub papier japoński — 5 ark.
 
-WICHEREK 15
+#### WICHEREK 15
 
 * listewki sosnowe 3x3 mm — 15 m
 * 5x3 mm — 7 m
@@ -262,7 +263,7 @@ WICHEREK 15
 * papier japoński — 5 ark.
 * lub cienki papier pakowy Natron — 1 ark.
 
-WICHEREK 25
+#### WICHEREK 25
 
 * listewki sosnowe 5x3 mm — 20 m
 * 10x3mm — 7 m
@@ -273,7 +274,7 @@ WICHEREK 25
 * albo szprychy rowerowe — 6 szt.
 * papier pakowy Natron, cienki — 2 ark.
 
-WICHEREK 50
+#### WICHEREK 50
 
 * listewki sosnowe 5x3 mm — 15 m
 * 10x3mm — 15 m
@@ -283,7 +284,7 @@ WICHEREK 50
 * lub drut stalowy o średnicy 3 mm — 2 m
 * papier pakowy Natron gruby — 2 ark.
 
-WICHEREK 25P
+#### WICHEREK 25P
 
 * listewki sosnowe 5x3 mm — 20 m
 * 10x3mm — 7 m

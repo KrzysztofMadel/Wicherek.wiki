@@ -60,57 +60,16 @@ Możliwości te przedstawione są na rysunku 8.3, a podstawowe dane techniczne c
 
 Tablica 8.1. Podstawowe dane techniczne modeli typu WICHEREK
 
-| Wersja modelu | Pojemność silnika napędowego (cm³) | Cięciwa skrzydła l (mm) | Rozpiętość modelu B (mm) | Powierzchnia całkowita S+S (dm²) | Długość modelu L (mm) | Średni ciężar bez wyposażenia (G) |
-| ------ | ------ | ------ | ------ | ------ | ------ | ------ |
-S
-T
-W
-Wicherek 5
-Wicherek 10
-Wicherek 15
-Wicherek 25
-Wicherek 50
-0,2
-0,5
-1,0
-2,0
-3,5
-0,5
-0,8
-1,5
-2,5
-5,0
-0,8
-1,0
-2,0
-3,5
-10,0
-120
-150
-190 (200)*
-240
-300
-880
-1100
-1380
-1760
-2220
-12,8
-20,0
-31,3 (32,0)
-51,3
-80,0
-570
-720
-900
-1150
-1440
-180
-300
-550
-1000
-1800
-* bardziej polecany wymiar cięciwy
+| Wersja modelu | Pojemność silnika (cm³) S-T-W | Cięciwa skrzydła l (mm) | Rozpiętość B (mm) | Powierzchnia całkowita S+S (dm²) | Długość L (mm) | Ciężar bez wyposażenia (G) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Wicherek 5 | 0,2—0,5—0,8 | 120 | 880 | 12,8 | 570 | 180 |
+| Wicherek 10 | 0,5—0,8—1,0 | 150 | 1100 | 20,0 | 720 | 300 |
+| Wicherek 15 | 1,0—1,5—2,0 | 190 (200)¹ | 1380 | 31,3 (32,0) | 900 | 550 |
+| Wicherek 25 | 2,0—2,5—3,5 | 240 | 1760 | 51,3 | 1150 | 1000 |
+| Wicherek 50 | 3,5—5,0—10,0 | 300 | 2220 | 80,0 | 1440 | 1800 |
+
+¹ bardziej polecany wymiar cięciwy
+
 Oznaczenia:
 S — zastosowanie szkolne — lekkie modele swobodnie latające
 T — zastosowanie treningowe — lekkie modele zdalnie kierowane

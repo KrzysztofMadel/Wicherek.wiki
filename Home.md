@@ -58,28 +58,26 @@ WICHEREK 10 jest jednym z pięciu przedstawicieli licznej rodziny. Rodzina WICHE
 
 Możliwości te przedstawione są na rysunku 8.3, a podstawowe dane techniczne całej rodziny zawiera tablica 8.1. WICHERKA 10 już poznaliśmy, omówimy więc pozostałe modele.
 
-Tablica 8.1. Podstawowe dane techniczne modeli typu WICHEREK
+> Tablica 8.1. Podstawowe dane techniczne modeli typu WICHEREK
 
-| Wersja modelu | Pojemność silnika (cm³) S-T-W | Cięciwa skrzydła l (mm) | Rozpiętość B (mm) | Powierzchnia całkowita S+S (dm²) | Długość L (mm) | Ciężar bez wyposażenia (G) |
-| --- | --- | --- | --- | --- | --- | --- |
+| Wersja modelu | Pojemność silnika (cm³) S—T—W | Cięciwa skrzydła (mm) | Rozpiętość (mm) | Powierzchnia całkowita (dm²) | Długość modelu (mm) | Ciężar bez wyposażenia (G) |
+| :------------ | :---: | :---: | :---: | :---: | :---: | :---: |
 | Wicherek 5 | 0,2—0,5—0,8 | 120 | 880 | 12,8 | 570 | 180 |
 | Wicherek 10 | 0,5—0,8—1,0 | 150 | 1100 | 20,0 | 720 | 300 |
 | Wicherek 15 | 1,0—1,5—2,0 | 190 (200)¹ | 1380 | 31,3 (32,0) | 900 | 550 |
 | Wicherek 25 | 2,0—2,5—3,5 | 240 | 1760 | 51,3 | 1150 | 1000 |
 | Wicherek 50 | 3,5—5,0—10,0 | 300 | 2220 | 80,0 | 1440 | 1800 |
 
-¹ bardziej polecany wymiar cięciwy
+> ¹ bardziej polecany wymiar cięciwy
 
-Oznaczenia:
-S — zastosowanie szkolne — lekkie modele swobodnie latające
-T — zastosowanie treningowe — lekkie modele zdalnie kierowane
-W — zastosowanie wyczynowe — ciężkie modele zdalnie kierowane (wieloczynnościowe, hydro itp.)
+> Oznaczenia:
+> S — zastosowanie szkolne — lekkie modele swobodnie latające
+> T — zastosowanie treningowe — lekkie modele zdalnie kierowane
+> W — zastosowanie wyczynowe — ciężkie modele zdalnie kierowane (wieloczynnościowe, hydro itp.)
 
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_3.png)
 
-
-
-8.3. Rodzina modeli typu WICHEREK, porównanie pięciu podstawowych sylwetek
-
+> 8.3. Rodzina modeli typu WICHEREK, porównanie pięciu podstawowych sylwetek
 
 WICHEREK 5 to malutki modelik kadłubowy o rozpiętości 880 mm. Może być napędzany najmniejszymi, produkowanymi obecnie silniczkami miniaturowymi o pojemności od 0,2 do 0,5 cm³.
 

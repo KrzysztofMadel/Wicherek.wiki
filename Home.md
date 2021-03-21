@@ -232,68 +232,68 @@ Do budowy poszczególnych wersji modelu potrzebne są następujące ilości pods
 
 WICHEREK 5
 
-— listwy sosnowe 2x2 mm — 8 m
-— 5x2 mm — 3 m
-— sklejka lotnicza 1,0 (ew. 1,5) mm — 16x40 cm
-— 1,5 mm — 20x25 cm
-— blacha duralowa 0,5—0.8 mm — 10x5 cm
-— lub drut stalowy o średnicy 1,0 mm — 1 m
-— albo szprychy rowerowe — 2 szt.
-— bibułka albo papier japoński — 3 ark.
+* listwy sosnowe 2x2 mm — 8 m
+* 5x2 mm — 3 m
+* sklejka lotnicza 1,0 (ew. 1,5) mm — 16x40 cm
+* 1,5 mm — 20x25 cm
+* blacha duralowa 0,5—0.8 mm — 10x5 cm
+* lub drut stalowy o średnicy 1,0 mm — 1 m
+* albo szprychy rowerowe — 2 szt.
+* bibułka albo papier japoński — 3 ark.
 
 WICHEREK 10
 
-— listewki sosnowe 3x3 mm — 10 m
-— 5x3 mm — 5 m
-— sklejka lotnicza 1,0 (ew. 1,5) mm — 20x40 cm
-— 1,5 mm — 12x6 cm
-— blacha duralowa 0,8—1,0 mm — 12x6 cm
-— lub drut stalowy 1.2 mm — 1 m
-— albo szprychy rowerowe — 2 szt.
-— bibułka lub papier japoński — 5 ark.
+* listewki sosnowe 3x3 mm — 10 m
+* 5x3 mm — 5 m
+* sklejka lotnicza 1,0 (ew. 1,5) mm — 20x40 cm
+* 1,5 mm — 12x6 cm
+* blacha duralowa 0,8—1,0 mm — 12x6 cm
+* lub drut stalowy 1.2 mm — 1 m
+* albo szprychy rowerowe — 2 szt.
+* bibułka lub papier japoński — 5 ark.
 
 WICHEREK 15
 
-— listewki sosnowe 3x3 mm — 15 m
-— 5x3 mm — 7 m
-— sklejka lotnicza 1,0 (ew. 1,5) mm — 25x60 cm
-— 1,5 mm — 32x40 cm
-— blacha duralowa 1,0x1,2 mm — 15x8 cm
-— lub drut stalowy o średnicy 1,5 mm — 1 m
-— albo szprychy rowerowe — 4 szt.
-— papier japoński — 5 ark.
-— lub cienki papier pakowy Natron — 1 ark.
+* listewki sosnowe 3x3 mm — 15 m
+* 5x3 mm — 7 m
+* sklejka lotnicza 1,0 (ew. 1,5) mm — 25x60 cm
+* 1,5 mm — 32x40 cm
+* blacha duralowa 1,0x1,2 mm — 15x8 cm
+* lub drut stalowy o średnicy 1,5 mm — 1 m
+* albo szprychy rowerowe — 4 szt.
+* papier japoński — 5 ark.
+* lub cienki papier pakowy Natron — 1 ark.
 
 WICHEREK 25
 
-— listewki sosnowe 5x3 mm — 20 m
-— 10x3mm — 7 m
-— sklejka lotnicza 1,5 (ew. 2,0) mm — 32x80 cm
-— 2,0—3,0 mm — 40x50 cm
-— blacha duralowa 1,2—1,5 mm — 20x10 cm
-— lub drut stalowy o średnicy 2 mm — 1,5 m
-— albo szprychy rowerowe — 6 szt.
-— papier pakowy Natron, cienki — 2 ark.
+* listewki sosnowe 5x3 mm — 20 m
+* 10x3mm — 7 m
+* sklejka lotnicza 1,5 (ew. 2,0) mm — 32x80 cm
+* 2,0—3,0 mm — 40x50 cm
+* blacha duralowa 1,2—1,5 mm — 20x10 cm
+* lub drut stalowy o średnicy 2 mm — 1,5 m
+* albo szprychy rowerowe — 6 szt.
+* papier pakowy Natron, cienki — 2 ark.
 
 WICHEREK 50
 
-— listewki sosnowe 5x3 mm — 15 m
-— 10x3mm — 15 m
-— sklejka lotnicza 1,5 (ew. 2,0) mm — 32x80 cm
-— 2,0—3,0 mm — 50x60 cm
-— blacha duralowa 2,0 mm — 25x12 cm
-— lub drut stalowy o średnicy 3 mm — 2 m
-— papier pakowy Natron gruby — 2 ark.
+* listewki sosnowe 5x3 mm — 15 m
+* 10x3mm — 15 m
+* sklejka lotnicza 1,5 (ew. 2,0) mm — 32x80 cm
+* 2,0—3,0 mm — 50x60 cm
+* blacha duralowa 2,0 mm — 25x12 cm
+* lub drut stalowy o średnicy 3 mm — 2 m
+* papier pakowy Natron gruby — 2 ark.
 
 WICHEREK 25P
 
-— listewki sosnowe 5x3 mm — 20 m
-— 10x3mm — 7 m
-— sklejka gospodarcza 4—5 mm — 50x120 cm
-— szprychy rowerowe o średnicy 2 mm — 6 szt.
-— papier pakowy Natron, gruby — 2 ark.
+* listewki sosnowe 5x3 mm — 20 m
+* 10x3mm — 7 m
+* sklejka gospodarcza 4—5 mm — 50x120 cm
+* szprychy rowerowe o średnicy 2 mm — 6 szt.
+* papier pakowy Natron, gruby — 2 ark.
 
-Rysunki montażowe
+### Rysunki montażowe
 
 Wykonanie rysunków montażowych, to praca nietrudna. Nabyte doświadczenie przyda się za to bardzo, kiedy będziemy samodzielnie opracowywać rysunki naszych przyszłych, własnych konstrukcji.
 

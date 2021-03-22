@@ -60,20 +60,20 @@ Możliwości te przedstawione są na rysunku 8.3, a podstawowe dane techniczne c
 
 > Tablica 8.1. Podstawowe dane techniczne modeli typu WICHEREK
 
-| Wersja modelu | Pojemność silnika (cm³) S—T—W | Cięciwa skrzydła (mm) | Rozpiętość (mm) | Powierzchnia całkowita (dm²) | Długość modelu (mm) | Ciężar bez wyposażenia (G) |
+| Wersja modelu | Pojemność silnika (cm³) S / T / W | Cięciwa skrzydła (mm) | Rozpiętość (mm) | Powierzchnia całkowita (dm²) | Długość modelu (mm) | Ciężar bez wyposażenia (G) |
 | :------------ | :---: | :---: | :---: | :---: | :---: | :---: |
-| Wicherek 5 | 0,2—0,5—0,8 | 120 | 880 | 12,8 | 570 | 180 |
-| Wicherek 10 | 0,5—0,8—1,0 | 150 | 1100 | 20,0 | 720 | 300 |
-| Wicherek 15 | 1,0—1,5—2,0 | 190 (200)¹ | 1380 | 31,3 (32,0) | 900 | 550 |
-| Wicherek 25 | 2,0—2,5—3,5 | 240 | 1760 | 51,3 | 1150 | 1000 |
-| Wicherek 50 | 3,5—5,0—10,0 | 300 | 2220 | 80,0 | 1440 | 1800 |
+| **Wicherek 5** | 0,2 / 0,5 / 0,8 | 120 | 880 | 12,8 | 570 | 180 |
+| **Wicherek 10** | 0,5 / 0,8 / 1,0 | 150 | 1100 | 20,0 | 720 | 300 |
+| **Wicherek 15** | 1,0 / 1,5 / 2,0 | 190 (200)¹ | 1380 | 31,3 (32,0) | 900 | 550 |
+| **Wicherek 25** | 2,0 / 2,5 / 3,5 | 240 | 1760 | 51,3 | 1150 | 1000 |
+| **Wicherek 50** | 3,5 / 5,0 / 10,0 | 300 | 2220 | 80,0 | 1440 | 1800 |
 
-> ¹ bardziej polecany wymiar cięciwy
+> ¹ Bardziej polecany wymiar cięciwy.
 
-> Oznaczenia:
-> S — zastosowanie szkolne — lekkie modele swobodnie latające
-> T — zastosowanie treningowe — lekkie modele zdalnie kierowane
-> W — zastosowanie wyczynowe — ciężkie modele zdalnie kierowane (wieloczynnościowe, hydro itp.)
+>  Oznaczenia:
+> S — zastosowanie szkolne — lekkie modele swobodnie latające;
+> T — zastosowanie treningowe — lekkie modele zdalnie kierowane;
+> W — zastosowanie wyczynowe — ciężkie modele zdalnie kierowane (wieloczynnościowe, hydro itp.).
 
 ![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_3.png)
 
@@ -303,12 +303,14 @@ Wykonamy rysunki montażowe zasadniczych zespołów modelu, jak skrzydła, state
 Skrzydło ma dwie odejmowane symetryczne połowy. Na rysunku 8-11 przedstawiony jest konstrukcyjny i montażowy rysunek jednej połówki. Widać wyraźnie duże uproszczenie rysunku montażowego — jest to zwykły prostokąt, przedzielony poprzecznie równymi odstępami żeberek z zaznaczonym położeniem dźwigarów.
 
 
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_11.png)
 
-8-11. Konstrukcyjny i montażowy rysunek skrzydła WICHERKA 10 (dane w nawiasach dotyczą WICHERKA 15)
+> 8-11. Konstrukcyjny i montażowy rysunek skrzydła WICHERKA 10 (dane w nawiasach dotyczą WICHERKA 15)
 
 
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_12.png)
 
-8-12. Rysunki statecznika poziomego
+> 8-12. Rysunki statecznika poziomego
 
  
 
@@ -320,25 +322,25 @@ Konstrukcja kadłuba (rys. 8-13) mimo że pozornie może się wydawać skompliko
 
 
 
-8-13. Konstrukcyjny rysunek kadłuba (elementy narysowane liniami przerywanymi stosowane mogą być w modelach o rozmiarach „15”, „25” i „50”)
+> 8-13. Konstrukcyjny rysunek kadłuba (elementy narysowane liniami przerywanymi stosowane mogą być w modelach o rozmiarach „15”, „25” i „50”)
 
 
 Wykonanie rysunku montażowego podzielimy na kilka etapów (rys. 8-14 a, b, i c).
 
 
 
-8-14. Zasada wykonania montażowego rysunku kadłuba
+> 8-14. Zasada wykonania montażowego rysunku kadłuba
 
 
 
-8-15. Kształt przedniej bocznej ścianki kadłuba
+> 8-15. Kształt przedniej bocznej ścianki kadłuba
 
 
-1. Rysujemy dwie prostopadłe osie x i y przecinające siew punkcie O; długość osi x powinna być co najmniej taka jak długość modelu. Teraz nanosimy na rysunek charakterystyczne punkty obrysu kadłuba: punkt A — leżący na osi y w odległości 50 mm od punktu O, punkt 6 — na osi x w odległości 195 mm; punkt C — w odległości 700 m i 20 mm ponad osią x, tuż obok, wyżej o 6 mm bliźniaczy punkt C1, punkt E na wysokości 100 mm ponad osią x i 120 mm odległy od osi y, punkt D o 150 mm oddalony od punktu E i położony o 10 mm od niego niżej oraz ostatni punkt F — położony 25 mm do przodu i poniżej od punktu E.
+* Rysujemy dwie prostopadłe osie x i y przecinające siew punkcie O; długość osi x powinna być co najmniej taka jak długość modelu. Teraz nanosimy na rysunek charakterystyczne punkty obrysu kadłuba: punkt A — leżący na osi y w odległości 50 mm od punktu O, punkt 6 — na osi x w odległości 195 mm; punkt C — w odległości 700 m i 20 mm ponad osią x, tuż obok, wyżej o 6 mm bliźniaczy punkt C1, punkt E na wysokości 100 mm ponad osią x i 120 mm odległy od osi y, punkt D o 150 mm oddalony od punktu E i położony o 10 mm od niego niżej oraz ostatni punkt F — położony 25 mm do przodu i poniżej od punktu E.
 
-2. Łączymy naniesione punkty, aby otrzymać obrys kadłuba. Przód kadłuba możemy narysować „na oko”, według swego uznania, lub przenieść ten obrys z rysunku 8-15 przy pomocy kratek o boku o 1 cm. Do nakreślonego obrysu dorysowujemy jeszcze kształt statecznika pionowego, według podanych wymiarów, a następnie dzielimy długość kadłuba szeregiem wymiarów podanych u spodu rysunku; w punktach wyznaczonych przez te wymiary kreślimy linie prostopadłe do osi x; ich przecięcia z obrysem kadłuba określają położenie wręg f, 2, 3 i rozpórek kadłuba.
+* Łączymy naniesione punkty, aby otrzymać obrys kadłuba. Przód kadłuba możemy narysować „na oko”, według swego uznania, lub przenieść ten obrys z rysunku 8-15 przy pomocy kratek o boku o 1 cm. Do nakreślonego obrysu dorysowujemy jeszcze kształt statecznika pionowego, według podanych wymiarów, a następnie dzielimy długość kadłuba szeregiem wymiarów podanych u spodu rysunku; w punktach wyznaczonych przez te wymiary kreślimy linie prostopadłe do osi x; ich przecięcia z obrysem kadłuba określają położenie wręg f, 2, 3 i rozpórek kadłuba.
 
-3. Kreślimy położenie wręg i rozporek uważając, aby przebiegały one tak, jak na rysunku. Jeżeli budujemy wersję 5 lub 10, to wystarczy przenieść tylko te rozporki, które są oznaczone linią ciągłą. Dla większych wersji WICHERKA dochodzą dodatkowe rozporki, które zaznaczono linią przerywaną; to samo dotyczy statecznika pionowego.
+* Kreślimy położenie wręg i rozporek uważając, aby przebiegały one tak, jak na rysunku. Jeżeli budujemy wersję 5 lub 10, to wystarczy przenieść tylko te rozporki, które są oznaczone linią ciągłą. Dla większych wersji WICHERKA dochodzą dodatkowe rozporki, które zaznaczono linią przerywaną; to samo dotyczy statecznika pionowego.
 
 Na zakończenie wrysowujemy obrys przy kadłubowego żebra, biorąc odpowiedni profil z rysunku zamieszczonego na wkładce, ark. 4, gdzie podano go w naturalnej wielkości. Rysunku montażowego górnego obrysu kadłuba nie będziemy wykonywać, ponieważ kadłub jest bardzo prosty i ma wszędzie jednakową szerokość 40 mm.
 
@@ -346,29 +348,29 @@ Na zakończenie wrysowujemy obrys przy kadłubowego żebra, biorąc odpowiedni p
 
 Cały model bez specjalnego wysiłku może być wykonany w ciągu 2 tygodni — według następującego programu:
 
-1 dzień — przygotowanie i sklejenie kratownic kadłuba, sklejenie kratownicy statecznika pionowego,
-2 dzień — wykonanie wręg i rozpórek oraz zmontowanie kadłuba,
-3 dzień — przygotowanie żeberek skrzydła i statecznika poziomego,
-4 dzień — zmontowanie obu połówek skrzydła oraz statecznika poziomego,
-5 dzień — oczyszczenie i wykończenie części modelu, wykonanie zastrzałów i zamocowań,
-6 dzień — wykonanie i zamontowanie podwozia,
-7 dzień — wykonanie zamocowania i zamontowanie silnika,
-8 dzień — zmontowanie i sprawdzenie całej konstrukcji,
-9 dzień — pokrycie modelu i wstępna impregacja,
-10 dzień — ostateczna impregnacja i wysuszenie,
-11 dzień — wykończenie i sprawdzenie gotowego modelu,
-12 dzień — pierwszy lot.
+* 1 dzień — przygotowanie i sklejenie kratownic kadłuba, sklejenie kratownicy statecznika pionowego,
+* 2 dzień — wykonanie wręg i rozpórek oraz zmontowanie kadłuba,
+* 3 dzień — przygotowanie żeberek skrzydła i statecznika poziomego,
+* 4 dzień — zmontowanie obu połówek skrzydła oraz statecznika poziomego,
+* 5 dzień — oczyszczenie i wykończenie części modelu, wykonanie zastrzałów i zamocowań,
+* 6 dzień — wykonanie i zamontowanie podwozia,
+* 7 dzień — wykonanie zamocowania i zamontowanie silnika,
+* 8 dzień — zmontowanie i sprawdzenie całej konstrukcji,
+* 9 dzień — pokrycie modelu i wstępna impregacja,
+* 10 dzień — ostateczna impregnacja i wysuszenie,
+* 11 dzień — wykończenie i sprawdzenie gotowego modelu,
+* 12 dzień — pierwszy lot.
 
 ### Wykonanie skrzydeł i statecznika
 
 Rozpoczynamy od przygotowania kompletu żeberek do skrzydła. W tym celu należy przerysować dokładnie (za pomocą kalki technicznej) właściwy profil, nalepić na sklejkę i wykonać dokładny szablon. Za pomocą tego szablonu obrysowujemy żeberka na sklejce i następnie wycinamy. Wycinamy 22 żeberka ze sklejki 1 mm i 4 ze sklejki 1,5 mm. Żeberka wycinamy z pewnym zapasem (około 1 mm na stronę); z grubszej sklejki włośnicą, a nożyczkami z cieńszej. Można przy tym ułatwić sobie pracę; pociąć sklejkę nożem na cienkie paski i na każdym z nich wrysować po dwa żeberka (rys. 8-16). Wówczas linie wycinania mogą być proste, można użyć zwykłej piłki, a nawet wycinać po kilka żeberek jednocześnie.
 
 
-8-16. Ułatwienia przy rysowaniu i wycinaniu żeberek
+> 8-16. Ułatwienia przy rysowaniu i wycinaniu żeberek
 
 
 
-8-17. Sposób zmontowania bloku żeberek
+> 8-17. Sposób zmontowania bloku żeberek
 
 
 Przygotowane żeberka składamy w jeden blok, zachowując kolejność podaną na rysunku 8-17, dodajemy po obu stronach dwa dokładnie obrobione szablony i wiercimy w całości dwa otwory o średnicy 3-4 mm na kołki mocujące. Jeżeli nie mamy wiertarki, możemy sobie poradzić bez niej, wykonując otwory w każdym żeberku osobno czworokątnym rozwiertaczkiem lub pilniczkiem, a następnie po złożeniu zbijamy blok żeberek za pomocą gwoździ lub drewnianych kołków.
@@ -377,23 +379,22 @@ Zmontowany blok obrabiamy bądź pilnikiem w imadle, bądź na papierze ścierny
 
 
 
-8-19. Wykończenie boku żeberek oraz gotowe wyażurowane żeberko
+> 8-19. Wykończenie boku żeberek oraz gotowe wyażurowane żeberko
 
 Teraz blok rozbieramy, wyraźnie numerując kolejno zdejmowane żeberka. Kto chce, może żeberka wyażurować (oprócz grubszych żeberek przykadłubowych). Skrzydło będzie wówczas lżejsze, co polepszy osiągi modelu. Pozostaje nam jeszcze wycięcie sklejonych zakończeń i możemy przystąpić do montażu. Montujemy na desce montażowej.
 
 Sposób montażu wyjaśnia rysunek 8-20 (poniższy):
 
 
-8-20. Montaż skrzydła
+> 8-20. Montaż skrzydła
 
  
 
 A kolejność jest następująca:
-
-— układamy na rysunku dolny dźwigar i przymocowujemy go do deski za pomocą krawieckich szpilek, uważając, aby się nie powichrował;
-— wkładamy żeberka kolejno według numeracji (od nr 2 do 12), smarując miejsca połączenia klejem;
-— wkładamy krawędź natarcia i krawędź spływu, dociskając je do żeber szpilkami; dla ułatwienia montażu należy wykonać w krawędzi spływu płytkie (1 — 1,5 mm) nacięcia na końce żeberek;
-— wkładamy górny dźwigar i zakończenie. Wszystkie żeberka powinny być ustawione pionowo z wyjątkiem żebra przy kadłubowego, które musi być odchylone od plonu o kąt 10°, co sprawdzamy za pomocą przygotowanego szablonu. Jeżeli sklejamy klejem szybkoschnącym, możemy zmontować całe skrzydło na sucho i dopiero wtedy zalać połączenia kropelkami kleju. Używając kleju trzeba smarować każde połączenie przed sklejeniem. Należy zwrócić uwagę, aby nie skleić przypadkiem dwu jednakowych połówek skrzydła, np. dwu lewych lub dwu prawych. Sklejone skrzydła należy pozostawić na desce aż do wyschnięcia, co trwa około 24 godzin, a następnie odjąć od deski, oczyścić papierem ściernym, usuwając ewentualne nierówności i niedokładności sklejenia oraz wykończyć.
+* układamy na rysunku dolny dźwigar i przymocowujemy go do deski za pomocą krawieckich szpilek, uważając, aby się nie powichrował;
+* wkładamy żeberka kolejno według numeracji (od nr 2 do 12), smarując miejsca połączenia klejem;
+* wkładamy krawędź natarcia i krawędź spływu, dociskając je do żeber szpilkami; dla ułatwienia montażu należy wykonać w krawędzi spływu płytkie (1 — 1,5 mm) nacięcia na końce żeberek;
+* wkładamy górny dźwigar i zakończenie. Wszystkie żeberka powinny być ustawione pionowo z wyjątkiem żebra przy kadłubowego, które musi być odchylone od plonu o kąt 10°, co sprawdzamy za pomocą przygotowanego szablonu. Jeżeli sklejamy klejem szybkoschnącym, możemy zmontować całe skrzydło na sucho i dopiero wtedy zalać połączenia kropelkami kleju. Używając kleju trzeba smarować każde połączenie przed sklejeniem. Należy zwrócić uwagę, aby nie skleić przypadkiem dwu jednakowych połówek skrzydła, np. dwu lewych lub dwu prawych. Sklejone skrzydła należy pozostawić na desce aż do wyschnięcia, co trwa około 24 godzin, a następnie odjąć od deski, oczyścić papierem ściernym, usuwając ewentualne nierówności i niedokładności sklejenia oraz wykończyć.
 
 Do wykończenia będzie należało (patrz rys. 8-11): przyklejenie przy czwartym żeberku klocka bukowego 8x8 mm do zamocowania dźwigara, zamocowanie haczyka na gumę mocującą, wklejenie narożników oraz klejenie przestrzeni pomiędzy dwoma przykadłubowymi żebrami kartonem, balsą lub cienką sklejką (0,6 mm).
 
@@ -413,7 +414,7 @@ W międzyczasie wykonujemy prostokątne wręgi. Dla WICHERKA 10 i 25 posługujem
 
 
 
-8-23. Podstawowe wymiary oraz sposób wykreślania wręg kadłuba
+> 8-23. Podstawowe wymiary oraz sposób wykreślania wręg kadłuba
 
 
 Po odjęciu wyschniętych kratownic, rozdzieleniu (żyletką) i oczyszczeniu, możemy przystąpić do montowania kadłuba. Przede wszystkim należy dopasować i zakleić wręgi między bocznymi sklejkowymi ściankami kratownic oraz wkleić przykładłubowe żebra skrzydła. Teraz dopiero możemy przystąpić do wklejania rozpórek.
@@ -422,11 +423,11 @@ W tym celu należy sobie przygotować odpowiednią liczbę równo przyciętych p
 
 
 
-8-24. Praktyczny sposób równego przycinania rozpórek
+> 8-24. Praktyczny sposób równego przycinania rozpórek
 
 
 
-8-25. Sposób i miejsce wklejenia poprzecznych rozporek
+> 8-25. Sposób i miejsce wklejenia poprzecznych rozporek
 
  
 
@@ -436,14 +437,14 @@ W trakcie montażu rozpórek zaklejamy w kadłubie również statecznik pionowy,
 
 
 
-8-26. Sposób zamontowania statecznika pionowego
+> 8-26. Sposób zamontowania statecznika pionowego
 
  
 
 Ostateczne wykończenie kadłuba (patrz rys. 8-14) polega na:
-— wklejeniu kołków mocujących skrzydło (najlepiej z bambusu).
-— wklejeniu podpórki pod statecznik poziomy (balsa, korek) i oprofilowaniu jej z boku dodatkowymi listewkami,
-— zaklejeniu kołeczków na gumki mocujące statecznik (sosna).
+* wklejeniu kołków mocujących skrzydło (najlepiej z bambusu).
+* wklejeniu podpórki pod statecznik poziomy (balsa, korek) i oprofilowaniu jej z boku dodatkowymi listewkami,
+* zaklejeniu kołeczków na gumki mocujące statecznik (sosna).
 
  
 
@@ -456,21 +457,21 @@ Podwozie (rys. 8-27) nie jest zbyt skomplikowane. Golenie wykonujemy z blachy du
 Oprócz goleni należy wykonać również łącznik. który wiążąc obie golenie zabezpiecza tym samym kadłub przed rozerwaniem. Schemat montażowy podwozia podany jest na rysunku 8-28. Golenie przykręcamy do bocznych ścianek kadłuba za pomocą czterech śrubek. Łącznik i nakrętki można zakleić w kadłubie, co umożliwi łatwe odejmowanie podwozia po oklejeniu modelu. Odpowiednie przygięcie blach ułatwia ustawienie właściwego rozstawu kół podwozia. W razie braku blachy duralowej całe podwozie można wykonać z drutu (rys. 8-29). Sposób jest bardzo prosty, szprychy rowerowe są łatwe do nabycia.
 
 
-8-27. Główne podwozie Wicherka
+> 8-27. Główne podwozie Wicherka
 
  
 
 
 
-8-28. Montażowy schemat podwozia wykonanego z blachy duralowej
+> 8-28. Montażowy schemat podwozia wykonanego z blachy duralowej
 
  
 
 
 
-8-29. Sposób wykonania głównego podwozia z drutu stalowego:
-a — jednogoleniowego do małych modeli,
-b — dwugoleniowego do modeli większych
+> 8-29. Sposób wykonania głównego podwozia z drutu stalowego:
+> a — jednogoleniowego do małych modeli,
+> b — dwugoleniowego do modeli większych
 
 
 Silnik zamocowany jest do kadłuba za pośrednictwem dwóch metalowych kątowników (blacha 1 mm — mosiężna lub żelazna), przykręconych śrubkami do konsolek i jedną śrubką do każdej ścianki bocznej (rys. 8-30). Takie zamocowanie pozwala na wygodną regulację kąta nachylenia silnika.
@@ -483,14 +484,14 @@ Aby zamontować skrzydła, musimy wykonać zastrzały. Ich konstrukcja i wykonan
 
 
 
-8.30. Schemat montażu silnika
+> 8.30. Schemat montażu silnika
 
 
 Skrzydła mocujemy w następujący sposób: zakładamy skrzydła na kołki ustalające, haczyki łączymy gumą, następnie wkładamy końcówki zastrzałów w kadłub i również związujemy gumkami. Takie zamocowanie jest trwałe i elastyczne. Kontrola zamocowania przed oklejeniem modelu polega przede wszystkim na sprawdzeniu, czy kąty ustawienia obu płatów są jednakowe.
 
 
 
-8-31. Silnik zamontowany w kadłubie modelu. Widoczny zbiorniczek paliwa, wykonany ze szklanej fiolki po lekarstwach
+> 8-31. Silnik zamontowany w kadłubie modelu. Widoczny zbiorniczek paliwa, wykonany ze szklanej fiolki po lekarstwach
 
 
 
@@ -502,14 +503,15 @@ Kontrolujemy to patrząc na model z dużej odległości, od przodu. W przypadku 
 
 
 
-8-33. Wykonanie zastrzałów i montaż skrzydeł:
-a — zakładanie gumy łączącej skrzydła, b — dopasowanie i mocowanie zastrzałów
+> 8-33. Wykonanie zastrzałów i montaż skrzydeł:
+> a — zakładanie gumy łączącej skrzydła, 
+> b — dopasowanie i mocowanie zastrzałów
 
  
 
 
 
-8-34. Kompletnie zmontowany model przygotowany do oklejania
+> 8-34. Kompletnie zmontowany model przygotowany do oklejania
 
 Tak sprawdzona konstrukcja jest gotowa do pokrycia (rys. 8-34).
 
@@ -518,43 +520,43 @@ Model możemy pokryć zwyczajnym papierem pakowym lub papierem japońskim. Niże
 ### Pokrycie, impregnacja, wykończenie
 
 Pokrywanie zwykłym papierem. Rozpoczynamy od oklejenia skrzydeł i statecznika (rys. 8-35) Używamy do tego celu kazeinowego kleju Certus. który należy rozrobić na kilka godzin wcześniej, łby uzyskał pełną wartość klejącą. Klej nie powinien być zbyt gęsty, ale również i nie wodnisty. Można użyć rozwodnionego kleju Wikol, trzeba jednak pamiętać, że klej ten prędko wysycha i natychmiast prawie skleja papier z drewnem tak, że poprawić już nie można. Kolejność pracy jest następująca:
-— przygotowujemy odpowiednie kawałki papieru, nieco większe niż oklejana powierzchnia,
-— smarujemy klejem wszystkie żeberka, krawędzie natarcia i spływu — zaczynając od górnej powierzchni skrzydła; smarować należy dość obficie, tak aby na krawędzi żeberka tworzył się wałeczek kleju — inaczej klej może miejscami wyschnąć,
-— ścieramy ręką nadmiar kleju i szybko przykładamy papier, naciągając go wzdłuż skrzydła (rys. 8-35a),
-— przyklejamy papier do dwóch skrajnych żeberek skrzydła, przygładzając klejenie palcem lub paznokciem; następnie to samo robimy przy następnych żeberkach, uważając by rozciągać papier od środka w stronę krawędzi natarcia i spływu (rys. 8-35b),
-— przyklejamy papier wzdłuż krawędzi natarcia i spływu, wyciągając jednocześnie wszystkie zmarszczki podłużne (rys. 8-35c),
-— przy oklejaniu zakończenia skrzydła kawałek papieru należy dobrze dopasować do linii klejenia, aby połączenie pokrycia wypadło na żeberku (rys. 8-35d),
-— papieru nie należy obcinać tuż przy listewce, lecz pozostawić kawałek i okleić listewkę dookoła,
-— omówione czynności powtarzamy w odniesieniu do spodniej powierzchni skrzydła i drugiej jego połówki,
-— całkowicie oklejone skrzydła zwilżamy lekko czystą wodą za pomocą zwykłego rozpylacza lub waty (rys. 8-35e); należy uważać, aby przy zwilżaniu nie zrobić dziury lub nie wgnieść papieru — zwilżone pokrycie marszczy się, co jest zupełnie naturalne — pokrycia kartonowego Me należy moczyć, gdyż może się brzydko pofałdować,
-— zwilżone skrzydło przymocowujemy do równej deski montażowej (rys. 8-35f) i pozostawiamy aż do całkowitego wyschnięcia; papier kurczy się wysychając, co sprawia, że pokrycie napręża się bardzo silnie, likwidując zmarszczki i niedokładności oklejenia; z tego powodu nie należy oklejać małych i delikatnych konstrukcji zbyt grubym papierem, ze względu na obawę powichrowania płaszczyzn od zbyt silnych naprężeń.
+* przygotowujemy odpowiednie kawałki papieru, nieco większe niż oklejana powierzchnia,
+* smarujemy klejem wszystkie żeberka, krawędzie natarcia i spływu — zaczynając od górnej powierzchni skrzydła; smarować należy dość obficie, tak aby na krawędzi żeberka tworzył się wałeczek kleju — inaczej klej może miejscami wyschnąć,
+* ścieramy ręką nadmiar kleju i szybko przykładamy papier, naciągając go wzdłuż skrzydła (rys. 8-35a),
+* przyklejamy papier do dwóch skrajnych żeberek skrzydła, przygładzając klejenie palcem lub paznokciem; następnie to samo robimy przy następnych żeberkach, uważając by rozciągać papier od środka w stronę krawędzi natarcia i spływu (rys. 8-35b),
+* przyklejamy papier wzdłuż krawędzi natarcia i spływu, wyciągając jednocześnie wszystkie zmarszczki podłużne (rys. 8-35c),
+* przy oklejaniu zakończenia skrzydła kawałek papieru należy dobrze dopasować do linii klejenia, aby połączenie pokrycia wypadło na żeberku (rys. 8-35d),
+* papieru nie należy obcinać tuż przy listewce, lecz pozostawić kawałek i okleić listewkę dookoła,
+* omówione czynności powtarzamy w odniesieniu do spodniej powierzchni skrzydła i drugiej jego połówki,
+* całkowicie oklejone skrzydła zwilżamy lekko czystą wodą za pomocą zwykłego rozpylacza lub waty (rys. 8-35e); należy uważać, aby przy zwilżaniu nie zrobić dziury lub nie wgnieść papieru — zwilżone pokrycie marszczy się, co jest zupełnie naturalne — pokrycia kartonowego Me należy moczyć, gdyż może się brzydko pofałdować,
+* zwilżone skrzydło przymocowujemy do równej deski montażowej (rys. 8-35f) i pozostawiamy aż do całkowitego wyschnięcia; papier kurczy się wysychając, co sprawia, że pokrycie napręża się bardzo silnie, likwidując zmarszczki i niedokładności oklejenia; z tego powodu nie należy oklejać małych i delikatnych konstrukcji zbyt grubym papierem, ze względu na obawę powichrowania płaszczyzn od zbyt silnych naprężeń.
 
 Cały proces pokrywania jest oczywiście podobny dla wszystkich płaszczyzn nośnych, a więc także dla statecznika poziomego.
 
 To samo dotyczy kadłuba, który pokrywany płaszczyznami, a więc osobno boki, górę i dół, przyklejając pokrycie do wszystkich rozpórek, wręg i podłużnie. Kadłuba nie potrzeba mocować do deski, ponieważ jego konstrukcja jest dostatecznie sztywna.
 
 Pokrywanie papierem japońskim. Pokrycie z papieru japońskiego jest lżejsze, mocniejsze i znacznie łatwiejsze do naprawy niż pokrycie zwykłe. Również metoda pokrywania jest prostsza. Różnice w stosunku do poprzednio opisanej metody są następujące:
-— do oklejania używa się zwykłego, rzadkiego Cellonu,
-— przycięty kawałek papieru (należy to zrobić ostrą żyletką) kładziemy na skrzydło i lekko naprężając (tylko ostrożnie) przyklejamy do skrajnych żeberek przy pomocy Cellonu, smarując pędzelkiem z zewnątrz — poprzez papier,
-— po przyklejeniu papieru do skrajnych żeberek, tą samą metodą przyklejamy go do pozostałych. uważając, aby nie ściągnąć papieru w jedną stronę i nie zmarszczyć pokrycia,
-— następnie przyklejamy papier do krawędzi i zanim Cellon wyschnie, naprężamy pokrycie, starając się usunąć podłużne fałdy, które mogą powstać przy przyklejaniu do żeber (należy to zrobić szybko, aby Cellon nie wysechł),
-— papieru japońskiego nie moczy się, oklejona powierzchnia gotowa jest do impregnacji.
+* do oklejania używa się zwykłego, rzadkiego Cellonu,
+* przycięty kawałek papieru (należy to zrobić ostrą żyletką) kładziemy na skrzydło i lekko naprężając (tylko ostrożnie) przyklejamy do skrajnych żeberek przy pomocy Cellonu, smarując pędzelkiem z zewnątrz — poprzez papier,
+* po przyklejeniu papieru do skrajnych żeberek, tą samą metodą przyklejamy go do pozostałych. uważając, aby nie ściągnąć papieru w jedną stronę i nie zmarszczyć pokrycia,
+* następnie przyklejamy papier do krawędzi i zanim Cellon wyschnie, naprężamy pokrycie, starając się usunąć podłużne fałdy, które mogą powstać przy przyklejaniu do żeber (należy to zrobić szybko, aby Cellon nie wysechł),
+* papieru japońskiego nie moczy się, oklejona powierzchnia gotowa jest do impregnacji.
 
 
 
-8-35. Przebieg pokrywania skrzydła papierem
+> 8-35. Przebieg pokrywania skrzydła papierem
 
  
 
 Impregnacja. Najważniejszym zabiegiem, mającym na celu naprężenie pokrycia i uodpornienie go przed wpływami wilgoci, jest impregnacja. Polega ona na pomalowaniu oklejonych elementów Cellonem. Malujemy rzadkim Cellonem, używając do tego celu miękkiego pędzelka, najlepiej płaskiego. Grube pędzle do akwarelek również są bardzo dobre.
 
 Bardzo ważna, ze względu na późniejsze właściwości lotne modelu, jest właściwa impregnacja skrzdeł i statecznika, którym grozi zwichrowanie pod naporem naprężającego się pokrycia, podobnie jak to było przy moczeniu papieru. Aby do tego nie dopuścić należy:
-— przymocować skrzydła i statecznik do deski tak jak na rysunku 8-35.
-— malować cienką warstwą w poprzek skrzydła, zamalowując kolejno przestrzenie pomiędzy żeberkami; pędzel należy prowadzić płynnymi ruchami — tam i z powrotem — szybko posuwając się naprzód; nie poprawiać poprzednio pomalowanej, podeschniętej już warstwy, chyba, że tworzą się zacieki, co świadczy o zbyt obfitym malowaniu,
-— pomalowana powierzchnia fałduje się, należy ją więc pozostawić tak długo przymocowaną do deski, aż się napręży i całkowicie wyschnie,
-— wyschnięte płaszczyzny odejmujemy od deski i malujemy je Cellonem pod spodem; po lekkim przeschnięciu z powrotem mocujemy je na desce (pamiętając o położeniu listewek pod krawędzie),
-— powtarzamy zabieg malując wierzch płatów po raz wtóry, a po wyschnięciu — spód; nie powinno się nakładać więcej niż trzy warstwy; zbyt duża bowiem ilość Cellonu ma silne właściwości deformujące, jest to szczególnie ważne dla delikatnego statecznika,
-— po nałożeniu ostatecznej warstwy pozostawiamy płaszczyzny na desce, aż Cellon odparuje całkowicie — trwa to zazwyczaj jedną lub dwie doby, a poznać można po tym, że pomalowane powierzchnie nie, wydzielają już zapachu; im dłużej będziemy suszyć płaszczyzny przypięte do deski, tym mniejsze będzie prawdopodobieństwo powichrowania ich w przyszłości.
+* przymocować skrzydła i statecznik do deski tak jak na rysunku 8-35.
+* malować cienką warstwą w poprzek skrzydła, zamalowując kolejno przestrzenie pomiędzy żeberkami; pędzel należy prowadzić płynnymi ruchami — tam i z powrotem — szybko posuwając się naprzód; nie poprawiać poprzednio pomalowanej, podeschniętej już warstwy, chyba, że tworzą się zacieki, co świadczy o zbyt obfitym malowaniu,
+* pomalowana powierzchnia fałduje się, należy ją więc pozostawić tak długo przymocowaną do deski, aż się napręży i całkowicie wyschnie,
+* wyschnięte płaszczyzny odejmujemy od deski i malujemy je Cellonem pod spodem; po lekkim przeschnięciu z powrotem mocujemy je na desce (pamiętając o położeniu listewek pod krawędzie),
+* powtarzamy zabieg malując wierzch płatów po raz wtóry, a po wyschnięciu — spód; nie powinno się nakładać więcej niż trzy warstwy; zbyt duża bowiem ilość Cellonu ma silne właściwości deformujące, jest to szczególnie ważne dla delikatnego statecznika,
+* po nałożeniu ostatecznej warstwy pozostawiamy płaszczyzny na desce, aż Cellon odparuje całkowicie — trwa to zazwyczaj jedną lub dwie doby, a poznać można po tym, że pomalowane powierzchnie nie, wydzielają już zapachu; im dłużej będziemy suszyć płaszczyzny przypięte do deski, tym mniejsze będzie prawdopodobieństwo powichrowania ich w przyszłości.
 
 Pokrywając Cellonem papier japoński, trzeba to robić delikatnie, zwłaszcza przy pierwszej warstwie, aby nie wgnieść papieru i nie zrobić zacieków przy zbyt obfitym malowaniu. Miękki pędzel ma tutaj zasadnicze znaczenie.
 
@@ -568,13 +570,13 @@ Oprócz tego będziemy mogli stosować malowanie całych powierzchni lakierami n
 
 
 
-8-36. Kilka propozycji ozdobnego malowania modelu
+> 8-36. Kilka propozycji ozdobnego malowania modelu
 
  
 
 
 
-8-37. Farbowanie papieru japońskiego
+> 8-37. Farbowanie papieru japońskiego
 
  
 
@@ -592,14 +594,14 @@ Po założeniu skrzydeł i statecznika sprawdzamy raz jeszcze cały model (rys. 
 
 
 
-8-38. Sprawdzenie symetrii płaszczyzn nośnych oraz nieprawidłowości, które muszą być konieczne usunięte
+> 8-38. Sprawdzenie symetrii płaszczyzn nośnych oraz nieprawidłowości, które muszą być konieczne usunięte
 
 
 Sprawdzamy przede wszystkim, czy płaszczyzny nośne są proste i dobrze ustawione oraz kontrolujemy położenie środka ciężkości, podpierając model pod skrzydłami, aż kadłub ustawi się poziomo (rys. 8-39). Prawidłowe wyważenie powinno się zawierać w granicach od 40—50% szerokości (cięciwy) skrzydła, co dla WICHERKA 10 daje odległość 60—75 cm od krawędzi natarcia. W przypadku gdyby środek ciężkości położony był dalej niż w połowie głębokości skrzydła, model należy wyważyć, przyklejając kawałek ołowiu (lub śrut ołowiany) w komorze silnikowej. Gdyby położenie środka ciężkości znalazło się zanadto z przodu, należy przykleić ciężarek (blaszkę) z tyłu kadłuba.
 
 
 
-8-39. Sprawdzenie położenia środka ciężkości
+> 8-39. Sprawdzenie położenia środka ciężkości
 
  
 
@@ -610,15 +612,15 @@ W okresie przygotowań dobrze jest również uruchomić i uregulować silnik zam
 ## Pierwszy lot
 
 Doczekaliśmy się więc — WICHEREK czeka na swój pierwszy lot. Powinien on się odbyć na lotnisku. Jeżeli w pobliżu nie ma aeroklubu, musimy sobie sami wyszukać odpowiednie „lotnisko”. Może to być łąka lub pole, które gwarantują przynajmniej kilometr niezadrzewionej przestrzeni. Organizujemy wyprawę... WICHERKA trzeba zapakować, aby się nie uszkodził w czasie transportu. Do tego celu najlepsza byłaby oczywiście specjalna skrzynka, jednak możemy sobie poradzić i bez niej, pakując model tak, jak na rysunku 8-40. Oprócz tego zabieramy ze sobą wszystkie narzędzia i akcesoria silnikowe oraz materiały i narzędzia, które mogą się przydać przy polowej naprawie modelu:
-— klej (możliwie gęsty i szybkoschnący),
-— listewki i kawałki sklejki,
-— grubsze nici, cienki drut miedziany,
-— papier pakowy lub lepiej papier japoński (w okładce z tekturki),
-— Cellon (dość gęsty) i pędzel.
-— nóż, nożyczki, żyletka,
-— pilnik półokrągły (200 mm), okrągły iglak, śrubokręt i płaskie szczypce,
-— guma w pasmach,
-— ściskacze drewniane lub metalowe — takie jak do bielizny.
+* klej (możliwie gęsty i szybkoschnący),
+* listewki i kawałki sklejki,
+* grubsze nici, cienki drut miedziany,
+* papier pakowy lub lepiej papier japoński (w okładce z tekturki),
+* Cellon (dość gęsty) i pędzel.
+* nóż, nożyczki, żyletka,
+* pilnik półokrągły (200 mm), okrągły iglak, śrubokręt i płaskie szczypce,
+* guma w pasmach,
+* ściskacze drewniane lub metalowe — takie jak do bielizny.
 
 W pogodny, możliwie bezwietrzny dzień jedziemy na lotnisko.
 
@@ -626,7 +628,7 @@ Oblatywanie modelu rozpoczynamy od sprawdzenia lotu ślizgowego z ręki. Jeżeli
 
 
 
-8-40. Złożony model przygotowany do transportu
+> 8-40. Złożony model przygotowany do transportu
 
  
 
@@ -634,38 +636,33 @@ Wypuszczamy model z rozbiegu — pod wiatr — skierowując maskę modelu lekko 
 
   
 
-8-41. Oblatywanie modelu
-a — tak należy trzymać model w chwili wypuszczania, b — tak należy wypuszczać, c — tak powinien wyglądać lot
+> 8-41. Oblatywanie modelu
+> a — tak należy trzymać model w chwili wypuszczania, b — tak należy wypuszczać, c — tak powinien wyglądać lot
 
 
 
-8-42. Model można złapać do ręki, gdy lot jest nieprawidłowy
+> 8-42. Model można złapać do ręki, gdy lot jest nieprawidłowy
 
 
 
-8-43. Pierwszy samodzielny lot silnikowy — sposób wypuszczenia modelu
+> 8-43. Pierwszy samodzielny lot silnikowy — sposób wypuszczenia modelu
 
 Oto możliwe nieprawidłowości lotu ślizgowego i sposoby ich usunięcia.
-
-— Model ma tendencję do nurkowania i zachowuje się tak, jakby skrzydła nie niosły: wypuścić z większą prędkością, a jeżeli to nie skutkuje, podłożyć podkładkę (ze sklejki 1 mm) pod krawędź spływu statecznika poziomego; zabieg powtarzać aż do osiągnięcia poprawnego lotu,
-
-— Model ma tendencję do wznoszenia połączoną z utratą prędkości — w następstwie czego następuje „przepadniecie” (zwalenie się) modelu i przejście do nurkowania (po modelarsku mówi się wówczas, że model jest „przeciągnięty” lub „pompuje”): zapobiec możemy przez ujęcie (ścięcie) podkładki pod krawędzią spływu statecznika poziomego.
-
-— Model zakręca: zawsze jest to wynik jakiejś niesymetrii (różnicy w kątach nastawienia płatów, zwichrzenia, krzywo zaklejonego statecznika pionowego itp.), niewielkie różnice możemy skorygować klapką na sterze kierunku; większe niedokładności wymagają już domowej przeróbki, dlatego trzeba model dobrze sprawdzać w domu przed wyjściem na lotnisko.
+* Model ma tendencję do nurkowania i zachowuje się tak, jakby skrzydła nie niosły: wypuścić z większą prędkością, a jeżeli to nie skutkuje, podłożyć podkładkę (ze sklejki 1 mm) pod krawędź spływu statecznika poziomego; zabieg powtarzać aż do osiągnięcia poprawnego lotu,
+* Model ma tendencję do wznoszenia połączoną z utratą prędkości — w następstwie czego następuje „przepadniecie” (zwalenie się) modelu i przejście do nurkowania (po modelarsku mówi się wówczas, że model jest „przeciągnięty” lub „pompuje”): zapobiec możemy przez ujęcie (ścięcie) podkładki pod krawędzią spływu statecznika poziomego.
+* Model zakręca: zawsze jest to wynik jakiejś niesymetrii (różnicy w kątach nastawienia płatów, zwichrzenia, krzywo zaklejonego statecznika pionowego itp.), niewielkie różnice możemy skorygować klapką na sterze kierunku; większe niedokładności wymagają już domowej przeróbki, dlatego trzeba model dobrze sprawdzać w domu przed wyjściem na lotnisko.
 
 ### Regulacja lotu ślizgowego
 
 Pierwszy lot silnikowy powinien się odbyć przy możliwie najmniejszych obrotach silnika. Wypuszczamy model z ręki pod wiatr i obserwujemy jego zachowanie się. Lot jest prawidłowy, gdy model wznosi się pod niewielkim kątem, zakręcając lekko w stronę przeciwną do kierunku obrotów śmigła (rys. 8-43).
 
 W locie silnikowym możemy się spotkać z różnymi nieprawidłowościami.
-
-— Jeżeli zakręt modelu jest zbyt ciasny i połączony dodatkowo z obniżeniem lotu — oznacza to, że kąt skręcenia silnika w bok (w kierunku zgodnym z obrotami) jest zbyt mały i trzeba go powiększyć przez poluzowanie śrub bocznych i dalsze skręcenie silnika. Jeżeli silnik już nie daje się skręcić, trzeba podpiłować (iglakiem) otwory w zamocowaniu.
-
-— Jeśli zakręt jest zgodny z kierunkiem obrotów śmigła (rys. 8-44), oznacza to, że kąt bocznego skręcenia silnika jest zbyt duży i trzeba go koniecznie zmniejszyć.
+* Jeżeli zakręt modelu jest zbyt ciasny i połączony dodatkowo z obniżeniem lotu — oznacza to, że kąt skręcenia silnika w bok (w kierunku zgodnym z obrotami) jest zbyt mały i trzeba go powiększyć przez poluzowanie śrub bocznych i dalsze skręcenie silnika. Jeżeli silnik już nie daje się skręcić, trzeba podpiłować (iglakiem) otwory w zamocowaniu.
+* Jeśli zakręt jest zgodny z kierunkiem obrotów śmigła (rys. 8-44), oznacza to, że kąt bocznego skręcenia silnika jest zbyt duży i trzeba go koniecznie zmniejszyć.
 
 
 
-8-44. Głęboki zakręt w kierunku zgodnym z obrotami śmigła jest niebezpieczny
+> 8-44. Głęboki zakręt w kierunku zgodnym z obrotami śmigła jest niebezpieczny
 
  
 
@@ -679,7 +676,7 @@ Po uzyskaniu pomyślnych wyników w lotach z ręki możemy spróbować startu sa
 
 
 
-8-45. Regulacja krążenia modelu przez skośne ustawienie statecznika poziomego
+> 8-45. Regulacja krążenia modelu przez skośne ustawienie statecznika poziomego
 
  
 
@@ -693,23 +690,19 @@ Jeśli model nie był zbyt mocno pomalowany, można go pomalować raz jeszcze Ce
 
 
 
-9-6. Konstrukcja pływaków (wymiary dla wersji 10) A-A1 — pływak zwykły, A-A2 — pływak ze skośnym dnem
+> 9-6. Konstrukcja pływaków (wymiary dla wersji 10) A-A1 — pływak zwykły, A-A2 — pływak ze skośnym dnem
 
 Teraz możemy przystąpić do budowy pływaków. Jak widzimy na rysunku 9-6, konstrukcja ich jest bardzo prosta. Tworzą je dwie płaskie sklejkowe ścianki, połączone rozpórkami. W miejscach przewidzianych na zamocowanie, konstrukcja wzmocniona jest wręgami, ścianki boczne są dla lekkości wyażurowane. Ich obrys można łatwo przenieść na papier w skali naturalnej, posługując się siatką kratek naniesioną na rysunek. Pływaki można dostosować do modeli różnych rozmiarów korzystając z tablicy 9.1. Tablica ta uwzględnia również materiały.
 
-Tablica 9.1 Pływaki dla WICHERKA H — wymiary i materiały
+> Tablica 9.1 Pływaki dla WICHERKA H — wymiary i materiały.
 
-Wersja modelu	Pojem. silnika
-[cm³]	Długość pływaka
-[mm]	Rozmiar kratki
-[mm]	Sklejka na ścianki
-i wręgi [mm]	Rozmiar rozpórek
-[mm]	Pokrycie dna
-5H	0,5	320	8	1,0	2x2	karton
-10H	1,0	400	10	1,5	3x3	j.w.
-15H	1,5	480	12	1,5	3x3	j.w.
-25H	2,5	640	16	2,0	3x5	0,8 mm sklejka
-50H	5,0	800	20	3,5	3x5	1,0 mm sklejka
+|Wersja modelu|Pojem. silnika cm³|Długość pływaka mm|Rozmiar kratki mm|Sklejka na ścianki i wręgi mm|Rozmiar rozpórek mm| Pokrycie dna |
+|:---|:---:|:---:|:---:|:---:|:---:|:---:|
+|5H |0,5 |320 |8 |1,0 |2x2 |karton|
+|10H |1,0 |400	|10	|1,5	|3x3	|j.w.|
+|15H |1,5 |480	|12	|1,5	|3x3	|j.w.|
+|25H |2,5 |640	|16	|2,0	|3x5	|0,8 mm sklejka|
+|50H |5,0 |800	|20	|3,5	|3x5	|1,0 mm sklejka|
 
 Szkielet pływaka sklejamy koniecznie klejem wodoodpornym (nitrocelulozowym). Po zmontowaniu należy przykleić do wręg klocki z lipiny lub buczyny, które będą stanowiły zamocowanie pływaka. Jeżeli przewidujemy podwozie z drutu, klocki trzeba przewiercić na średnicę równą średnicy drutu. Konstrukcję pływaka należy bardzo starannie i kilkakrotnie impregnować Cellonem, a wręgi, jeśli są ażurowane, zakleić papierem, dzięki czemu podzielimy pływak na kilka wodoszczelnych komór.
 
@@ -721,15 +714,15 @@ Zamocowanie pływaków do modelu możemy rozwiązać w dwojaki sposób, zależni
 
 
 
-9-7. Zamocowanie pływaków do kadłuba Wicherka W
-a — dla Wicherka 5W i 10W, b — dla większych modeli
+> 9-7. Zamocowanie pływaków do kadłuba Wicherka W
+> a — dla Wicherka 5W i 10W, b — dla większych modeli
 
 
 Zamocowanie tego typu jest korzystne dla niedużych lekkich modeli. W drugim przypadku, kiedy mamy do czynienia z większym modelem, lepiej stosować golenie z drutu (rys. 9-7b), który wówczas przechodzi na wylot poprzez kołki zaklejone w pływakach. Połączenie pomiędzy pływakami jest konieczne, ponieważ usztywnia całość i zabezpiecza przed „rozjeżdżaniem” się pływaków na wodzie. Można je stosować nawet do małych modeli. Wykonując golenie trzeba zachować dostateczna odległość górnej powierzchni pływaka od śmigła. Dla WICHERKA 10H odległość ta powinna wynosić co najmniej 50 mm. Pływaki należy ustawić tak, jak pokazuje rysunek 9-8. Ważne jest, aby stopień (redan) wysunięty był nieco (około 10% cięciwy skrzydła) przed środek ciężkości — ułatwia to oddzielenie się modelu od lustra wody.
 
 
 
-9-8. Ustawienie pływaków oraz dodatkowa powierzchnia ustateczniająca
+> 9-8. Ustawienie pływaków oraz dodatkowa powierzchnia ustateczniająca.
 
 
 Na tym praca się kończy — nasz wodny WICHEREK jest gotów do próbnych startów. Nową wersję WICHERKA trzeba raz jeszcze oblatać. Jest to konieczne, ponieważ zastosowanie dużych i ciężkich pływaków zmienia charakter modelu. Oblatania należy dokonać z ręki, najlepiej na trawiastej łące, która zapewni pływakom dostateczny poślizg podczas lądowania i zabezpieczy je przed obtarciem.
@@ -744,7 +737,7 @@ Przed startem należy model postawić na wodzie i sprawdzić, czy zajmuje on wł
 
 
 
-9-9. Prawidłowa pozycja modelu na wodzie
+> 9-9. Prawidłowa pozycja modelu na wodzie
 
 
 Przy starcie z wody nie można rozpoczynać lotów od najmniejszych obrotów silnika, ponieważ zbyt mały ciąg śmigła nie pozwoli modelowi na oderwanie się od wody. Obroty silnika powinny być jak największe i z tego właśnie powodu oblatywaliśmy model przedtem szczegółowo przy startach z ręki, aby mieć pewność, że skoro oderwie się on od wody, nic nieprzewidywalnego w locie silnikowym już nie zajdzie. Po uregulowaniu obrotów silnika ustawiamy model na wodzie dokładnie pod wiatr i wypuszczamy bez popychania. Nie trzeba koniecznie czekać na pogodę bezwietrzną — model jest przecież oblatany, a lekki, nie porywisty wiaterek jest nawet pożądany, gdyż skraca rozbieg modelu i ułatwia oderwanie się od wody.
@@ -753,12 +746,12 @@ Po krótkim rozbiegu pływaki wynurzają się z wody, a model ślizgając się p
 
 
 
-9-11. Najważniejsze fazy startu z wody
-a — pływanie, b — ślizg na redanie, c — oderwanie
+> 9-11. Najważniejsze fazy startu z wody
+> a — pływanie, b — ślizg na redanie, c — oderwanie
 
 
 
-9-12. Regulacja ustawienia pływaków
+> 9-12. Regulacja ustawienia pływaków
 
 
 Uskok na dnie pływaka, zwany popularnie stopniem lub redanem, ma właśnie za zadanie ułatwić ślizg po wodzie. Dzięki niemu pod dno pływaków zostaje zassane powietrze, co ułatwia wynurzenie się pływaków i powoduje, że ślizgają się one dotykając powierzchni wody tylko końcami redanów. Z tej pozycji łatwiej jest modelowi odkleić pływaki od wody niż gdyby przylegały one całą powierzchnią. Prawidłowe „wyjście na stopień” — tak się bowiem to popularnie nazywa — zależy tylko od właściwego ustawienia pływaków i od mocy silnika napędowego.
@@ -768,8 +761,8 @@ Wstępne ustawienie pływaków podane było na rysunku 9-8, zasady dokładniej r
 Jeżeli model w czasie startu zakręcą należy sprawdzić, czy ustawienie pływaków jest jednakowe. Patrząc od spodu sprawdzamy równoległość ustawienia pływaków, patrząc zaś z boku sprawdzamy, czy ich kąty ustawienia są takie same. Niewielki zakręt, zwłaszcza w stronę przeciwną do kierunku obrotów śmigła, może być spowodowany niedokładnym wypuszczeniem modelu pod wiatr. Aby się nie mylić, najlepiej obrać sobie jakiś punkt orientacyjny na horyzoncie zgodny z kierunkiem wiatru i w tę stronę zawsze wypuszczać model. Można również wypuścić model z lekką poprawką w stronę przeciwną do naturalnej tendencji zakręcania, a jeśli to nie pomaga, poprawić stery wodne.
 
 Zdarza się również często, że model mimo dostatecznej wydawałoby się prędkości nie może oddzielić się od wody. Mogą być tego dwa powody (rys. 9-12):
-— jeżeli model podnosi ogon do góry i przytapia przód pływaków, oznacza to, że pływaki należy przesunąć bardziej do przodu lub też przedłużyć tylne golenie, aby nadać pływakom większy kąt nastawienia,
-— jeżeli podczas startu końce pływaków są zanurzone i model ma trudności z wyjściem na stopień lub też odrywa się chwilami i skacze po wodzie, pływaki trzeba cofnąć do tyłu lub skrócić tylne golenie, aby zmniejszyć ich kąt nastawienia.
+* jeżeli model podnosi ogon do góry i przytapia przód pływaków, oznacza to, że pływaki należy przesunąć bardziej do przodu lub też przedłużyć tylne golenie, aby nadać pływakom większy kąt nastawienia,
+* jeżeli podczas startu końce pływaków są zanurzone i model ma trudności z wyjściem na stopień lub też odrywa się chwilami i skacze po wodzie, pływaki trzeba cofnąć do tyłu lub skrócić tylne golenie, aby zmniejszyć ich kąt nastawienia.
 
 Niemożność oderwania się od wody może być spowodowana również zgoła inną przyczyną, a mianowicie zbyt małym ciągiem śmigła, co z kolei może wynikać z zastosowania zbyt słabego, źle uregulowanego lub zużytego silnika, nieodpowiedniego śmigła, źle dobranego paliwa lub wreszcie zbyt dużego kąta nachylenia osi silnika do dołu.
 
@@ -781,7 +774,7 @@ Dorobienie pływaków nie jest zbyt trudne ani kłopotliwe, radości i dobrej za
 
   
 
-9-13. Piękne loty WICHERKA nad jeziorami mazurskimi. Zdjęcia przedstawiają zdalnie kierowaną wersję modelu
+> 9-13. Piękne loty WICHERKA nad jeziorami mazurskimi. Zdjęcia przedstawiają zdalnie kierowaną wersję modelu
 
 
 ## Wicherek Z — wersja zimowa
@@ -796,7 +789,7 @@ Rysunek 9-15 przedstawia nam szczegóły konstrukcji i sposób zamocowania jedne
 
 Rozmiary nart zależne są oczywiście od wielkości i ciężaru modelu. Im model jest większy i cięższy, tym większe powinny mieć narty, aby nie zapadał się w śniegu. Rysunek 9-16 ilustruje konstrukcję narty oraz podaje jej zasadnicze wymiary. Korzystając z tablicy 9-2 możemy dobrać odpowiednie wymiary nart zależnie od tego, do jakiej wersji WICHERKA mają być przystosowane.
 
-Tablica 9-2. Wymiary nart dla WICHERKA Z
+> Tablica 9-2. Wymiary nart dla WICHERKA Z
 
 Wersja
 modelu	Pojem-
@@ -820,9 +813,9 @@ l
 Wykonanie narty jest bardzo proste. Należy ją skleić z dwóch pasków sklejki o grubości takiej jak na żeberka i szerokości b. Klejenie ułatwi nam prosty przyrząd pokazany również na rysunku 9-16, wykonany z kawałka deski. Kleimy na nim paski sklejkowe, przybijając je po prostu gwoździkami, aby podgięcia narty zostały zachowane. Po sklejeniu wyciągamy gwoździe, opiłowujemy nartę i po wycięciu odpowiedniego otworu zaklejamy sklejkowy wspornik (sklejka jak na wręgi lub lepiej grubsza). Narty można również wykonać z deseczki (balsowej lub lipowej). Płozę tylną można zrobić z kawałka balsy lub korka.
 
 Osobna sprawa to sposób zamocowania i ustawienia nart na modelu. Należy je tak zamocować, aby nie utrudniały startu i umożliwiały poprawne lądowanie. Jak to zrobić, widać wyraźnie na rysunku 9-17, który przedstawia przebieg właściwego lądowania modelu:
-— model szybując zbliża się do ziemi; narty musza być ustawione pod niewielkim kątem dodatnim w stosunku do osi kadłuba tak, aby zetknięcie ze śniegiem nastąpiło końcami, a nie czubami nart (rys. 9-17 a),
-— model ślizga się po powierzchni śniegu (lądowanie i start) z uniesionym ogonem; narty powinny zająć położenie równoległe do osi kadłuba, umożliwiając tym samym gładki poślizg (rys. 9-17 b),
-— model stoi na ziemi; narty również powinny dostosować się do tego położenia, gdyż inaczej ich końce zagłębiałyby się w śniegu utrudniając ruszanie z miejsca (rys. 9-17c).
+* model szybując zbliża się do ziemi; narty musza być ustawione pod niewielkim kątem dodatnim w stosunku do osi kadłuba tak, aby zetknięcie ze śniegiem nastąpiło końcami, a nie czubami nart (rys. 9-17 a),
+* model ślizga się po powierzchni śniegu (lądowanie i start) z uniesionym ogonem; narty powinny zająć położenie równoległe do osi kadłuba, umożliwiając tym samym gładki poślizg (rys. 9-17 b),
+* model stoi na ziemi; narty również powinny dostosować się do tego położenia, gdyż inaczej ich końce zagłębiałyby się w śniegu utrudniając ruszanie z miejsca (rys. 9-17c).
 
 Zabezpieczeniem przed niepożądanymi skutkami jest rozwiązanie pokazane na rysunku 9-18. Dodatni kąt nastawienia nadaje płozie sprężynka z cienkiego drutu stalowego lub gumka ściągająca. Aby te kąty, co jest bardzo ważne, były jednakowe dla obu nart, stosuje się ogranicznik w postaci linki przywiązanej do goleni i do nart. Linka ustala kąt dodatni, a pozostawia swobodę obracania się płozy w kierunku kątów ujemnych. Kąty nastawienia nart przednich ustala się zależnie od rodzaju śniegu:
 na śnieg puszysty daje się większe, a mniejsze kąty stosuje się na śniegu stwardniałym. Tylną nartę należy ustawić równolegle do osi kadłuba.
@@ -835,15 +828,15 @@ Start modelu na uwięzi ze śniegu jest bardzo ciekawy i dostarcza wiele emocji,
 
    
 
-9-14. Zimowa wersja WICHERKA
-a — początek rozbiegu, b — moment startu, c — start, d — powrót po locie
+> 9-14. Zimowa wersja WICHERKA
+> a — początek rozbiegu, b — moment startu, c — start, d — powrót po locie
 
 
 
-9-15. Konstrukcja oraz zamocowanie nart przednich i płozy ogonowej
+> 9-15. Konstrukcja oraz zamocowanie nart przednich i płozy ogonowej
 
 
-9-16. Zasadnicze wymiary oraz wykonanie narty
+> 9-16. Zasadnicze wymiary oraz wykonanie narty
 
 
 
@@ -871,21 +864,21 @@ Tak wykonany czub jest jednak zbyt lekki, aby mógł sam zrównoważyć brak sil
 
 
 
-9-20. Wykonanie czuba
+> 9-20. Wykonanie czuba
 
 
 Pozostaje jeszcze wykonać u góry nieduży otworek do napełniania balastem i czub jest gotowy. Wkładamy go pomiędzy dwie przednie ścianki kadłuba i przykręcamy z każdej strony za pomocą trzech małych wkrętów do drewna (rys. 9-21).
 
 
 
-9-21. Zamocowanie czuba w kadłubie modelu
+> 9-21. Zamocowanie czuba w kadłubie modelu
 
 
 Kto nie planuje w przyszłości zastosowania silnika, może po prostu wkleić czub na stałe. Płozę (rys. 9-22) możemy wykonać z drutu stalowego lub z bambusa. Jej przedni koniec jest lekko zagięty i włożony w skośny otwór, który należy wywiercić w czubie od spodu. Z drugiej strony płoza opiera się na wsporniku z grubszej sklejki i razem z nim przywiązana jest nićmi do dolnej poprzeczki wręgi 3 lub do łącznika z blachy duralowej, wykonanego jak dla wersji silnikowej.
 
 
 
-9-22. Konstrukcja i zamocowanie płozy
+> 9-22. Konstrukcja i zamocowanie płozy
 
 
 Połączenie wspornika z wręgą i miejsce związania zaklejamy. Wspornik i płozę należy tak dopasować, aby pomiędzy płozą a dnem kadłuba utworzyła się 10-milimetrowa szczelina, która pozwoli na uginanie się płozy i zapewni tym samym dobrą amortyzację. Płoza powinna wystawać około 15 mm poza wspornik, dzięki czemu powstanie zaczep, którego będziemy później używali przy starcie z holu. Aby poprawić własności lotne modelu, szczególnie na holu, dobrze jest przykleić na końcu kadłuba płetwę (patrz rys. 9-8 — Wersja wodna WICHERKA).
@@ -920,7 +913,7 @@ Jak szybko i jak długo należy biec przy wypuszczeniu? Zależy to wyłącznie o
 
 
 
-9-28. Klasyczny przebieg holowania modelu szybowca
+> 9-28. Klasyczny przebieg holowania modelu szybowca
 
 
 — Pierwsza faza zaczyna się w momencie wypuszczania. Holującemu wydaje się, że model wzbija się jakoś „niemrawo” i słabo ciągnie za linkę. Jeżeli nie będziemy biegli dostatecznie prędko, model na kilku metrach wysokości wyczepi się samoczynnie. Jeżeli prędkość holowania jest wystarczająca lub jeśli ją zwiększymy widząc, że nie ma efektów, model przejdzie do drugiej fazy i rozpocznie strome wznoszenie — silnie ciągnąc za hol.
@@ -961,11 +954,11 @@ Jako wymiar podstawowy przyjęto cięciwę skrzydła (głębokość, szerokość
 
 
 
-12-1. Projektowe proporcje modelu samolotu
-a — widok z boku, b — widok z góry, c — widok z przodu
+> 12-1. Projektowe proporcje modelu samolotu
+> a — widok z boku, b — widok z góry, c — widok z przodu
 
 
-Tablica 12-1. Zalecane wymiary cięciwy szkrzydła dla modeli różnego typu
+> Tablica 12-1. Zalecane wymiary cięciwy szkrzydła dla modeli różnego typu
 
 Pojemność
 silnika
@@ -1040,22 +1033,22 @@ akrobacyjne
 —
 300—D
 240—B
-Oznaczenia: G — górnopłat, D — dolnopłat, B — dwupłat
-* Zamiast cięciwy długości 200 mm można stosować cięciwę dł. 180 mm
+> Oznaczenia: G — górnopłat, D — dolnopłat, B — dwupłat
+> * Zamiast cięciwy długości 200 mm można stosować cięciwę dł. 180 mm
 
 Przy ustalaniu proporcji przyjęto następujące założenia i oznaczenia:
-— wymiar podstawowy — cięciwa skrzydła l
-— rozpiętość modelu b = 7,3 l
-— długość modelu L = 5 l
-— powierzchnia statecznika poziomego Sh = 0,3 powierzchni skrzydła S (nie mniej niż 0.25 S)
-— powierzchnia statecznika pionowego Sv = 0,06 S
-— kąt nastawienia skrzydła w stosunku do osi kadłuba +3°
-— wstępny kąt nastawienia statecznika poziomego w stosunku do osi kadłuba 0°
-— odległość statecznika poziomego od skrzydła 2,2 l, nie mniej niż 2 l
-— położenie środka ciężkości w granicach 0,4—0,5 l od krawędzi natarcia skrzydła
-— wznios skrzydła v 8—10°
-— profil skrzydła R 310 (płasko-wypukły), grubość 10%
-— profil statecznika poziomego R 308 (płasko-wypukły), grubość 8%
+* wymiar podstawowy — cięciwa skrzydła l
+* rozpiętość modelu b = 7,3 l
+* długość modelu L = 5 l
+* powierzchnia statecznika poziomego Sh = 0,3 powierzchni skrzydła S (nie mniej niż 0.25 S)
+* powierzchnia statecznika pionowego Sv = 0,06 S
+* kąt nastawienia skrzydła w stosunku do osi kadłuba +3°
+* wstępny kąt nastawienia statecznika poziomego w stosunku do osi kadłuba 0°
+* odległość statecznika poziomego od skrzydła 2,2 l, nie mniej niż 2 l
+* położenie środka ciężkości w granicach 0,4—0,5 l od krawędzi natarcia skrzydła
+* wznios skrzydła v 8—10°
+* profil skrzydła R 310 (płasko-wypukły), grubość 10%
+* profil statecznika poziomego R 308 (płasko-wypukły), grubość 8%
 
 Przy projektowaniu modelu wszystkie wymienione wymagania muszą być spełnione. Wymiary poszczególnych części modelu ustalamy wg proporcji podanych na rysunku 12-1.
 
@@ -1065,21 +1058,21 @@ Wiemy już, że siła nośna skrzydła i statecznika poziomego zależy w znaczny
 
 
 
-12-2. Sposób wykreślania płasko-wypukłych profili typu R
+> 12-2. Sposób wykreślania płasko-wypukłych profili typu R
 
 
 Kolejność postępowania jest następująca:
-— na dużym kawałku sztywnego papieru rysujemy odcinek równy długości profilu l,
-— w jednej trzeciej tego odcinka prowadzimy długą linię prostopadłą i odmierzamy w górę grubość profilu, która wynosi 0,1 l (10%) dla profilu skrzydła i 0,08 l (8%) dla profilu statecznika poziomego,
-— na końcu i na początku profilu odmierzamy odcinki po około 3 mm (grubość listewek),
-— stawiamy stopkę cyrkla na linii prostopadłej i dobierając odpowiedni promień staramy się połączyć łukiem najwyższy punkt profilu z krawędzią przednią (krawędź natarcia),
-— podobny łuk zataczamy w kierunku tylnej krawędzi (krawędź spływu) z tym, że trzeba będzie narysować znacznie większy promień; normalny cyrkiel może tu nie wystarczyć, poradzimy sobie używając do tego celu paska papieru, taka jak na rysunku.
+* na dużym kawałku sztywnego papieru rysujemy odcinek równy długości profilu l,
+* w jednej trzeciej tego odcinka prowadzimy długą linię prostopadłą i odmierzamy w górę grubość profilu, która wynosi 0,1 l (10%) dla profilu skrzydła i 0,08 l (8%) dla profilu statecznika poziomego,
+* na końcu i na początku profilu odmierzamy odcinki po około 3 mm (grubość listewek),
+* stawiamy stopkę cyrkla na linii prostopadłej i dobierając odpowiedni promień staramy się połączyć łukiem najwyższy punkt profilu z krawędzią przednią (krawędź natarcia),
+* podobny łuk zataczamy w kierunku tylnej krawędzi (krawędź spływu) z tym, że trzeba będzie narysować znacznie większy promień; normalny cyrkiel może tu nie wystarczyć, poradzimy sobie używając do tego celu paska papieru, taka jak na rysunku.
 
 Projektując indywidualnie, w przypadku gdy chcemy rozszerzyć zakres zastosowania modelu lub nadać mu bardziej wyczynowy charakter, możemy oczywiście zastosować inne profile zarówno do skrzydła, jak i do statecznika poziomego. Zmiany te będą polegały przede wszystkim na zastosowaniu bardziej wklęsłego profilu skrzydła w przypadku, gdy chcielibyśmy uzyskać mniejszą prędkość lotu (na przykład przy szybowcu termicznym), a dwuwypukłego dla szybszych modeli na uwięzi i modele zdalnie kierowanych. W obu przypadkach profil statecznika poziomego powinien być zmieniony nie na nośny, oparty na tej samej zasadzie co płaskowypukłe profile R, tylko na symetryczny. Zasada wykreślenia takiego profilu (profil R 304-4) o grubości 8% pokazana jest na rysunku 12-3.
 
 
 
-12-3. Sposób wykreślania profilu symetrycznego typu R
+> 12-3. Sposób wykreślania profilu symetrycznego typu R
 
 
 ### Sylwetka modelu
@@ -1088,7 +1081,7 @@ Czy tylko taki model, jak na rysunku 12-1 będzie dobrze latał? Niekoniecznie. 
 
 
 
-12-4. Zasady przekształcania sylwetki modelu
+> 12-4. Zasady przekształcania sylwetki modelu
 
 
 Na rysunku 12-4a przedstawiona jest podstawowa sylwetka modelu. Silnik umieszczony jest cylindrem do góry. Cylinder wystaje na zewnątrz kadłuba i jest nieprofilowany. Model ma prostą konstrukcję. Charakterystyczne jest umieszczenie statecznika pionowego z przodu, przed statecznikiem poziomym, dzięki czemu, jak wiemy, zamocowanie tego ostatniego jest bardzo proste. Sylwetka modelu jest prosta, miła dla oka.
@@ -1110,18 +1103,18 @@ a — widok z boku, b — widok z góry, c — widok z przodu
 
 
 Jeżeli planujemy, że model będzie użyty do startów zawodniczych, na przykład w zawodach zdalnie kierowanych modeli szybowców zboczowych, właściwości aerodynamiczne modelu mogą być stosunkowo łatwo poprawione. Uzyskuje się to przez:
-— Zwiększenie wydłużenia i powierzchni skrzydła przez dodanie do standardowego płata zbieżnych tarpezowych końcówek o proporcjach takich, jak na szkicu (zaznaczono linią przerywaną).
-— Odpowiednie zwiększenie powierzchni stateczników poziomego (kosztem wydłużenia) i pionowego (jak na rysunku).
-— Ewentualne oprofilowanie i przedłużenie przodu kadłuba dla zmniejszenia oporu i ułatwienia wyważenia modelu za pomocą ciężaru wyposażenia.
-— Zastosowanie (niekonieczne) innych profili do skrzydła, na przykład:
-— profilu E 385 dla modelu powolnego termicznego przeznaczonego do startu przy słabym wietrze lub
-— profilu E 387 dla modelu szybszego (zboczowego): profile te w naturalnej wielkości* podane są na rysunku 12-7.
+* Zwiększenie wydłużenia i powierzchni skrzydła przez dodanie do standardowego płata zbieżnych tarpezowych końcówek o proporcjach takich, jak na szkicu (zaznaczono linią przerywaną).
+* Odpowiednie zwiększenie powierzchni stateczników poziomego (kosztem wydłużenia) i pionowego (jak na rysunku).
+* Ewentualne oprofilowanie i przedłużenie przodu kadłuba dla zmniejszenia oporu i ułatwienia wyważenia modelu za pomocą ciężaru wyposażenia.
+* Zastosowanie (niekonieczne) innych profili do skrzydła, na przykład:
+* profilu E 385 dla modelu powolnego termicznego przeznaczonego do startu przy słabym wietrze lub
+* profilu E 387 dla modelu szybszego (zboczowego): profile te w naturalnej wielkości\* podane są na rysunku 12-7.
 
-* Ze względów technicznych na rys. podano profile o cięciwie 180 mm. Należy je stosować zamiast profili cięciwy dł. 200 mm.
+> \* Ze względów technicznych na rys. podano profile o cięciwie 180 mm. Należy je stosować zamiast profili cięciwy dł. 200 mm.
 
 
 
-Rys 12-7. Profile wyczynowych szybowców
+> Rys 12-7. Profile wyczynowych szybowców
 
 
 — Przy modelu zdalnie kierowanym, szczególnie szybszym, profil statecznika należy zmienić na symetryczny — R 304-4, a środek ciężkości przesunąć o 0,1 l do przodu.
@@ -1130,20 +1123,20 @@ Wersja dolnopłatowa (rys. 12-8) powstaje przez przeniesienie skrzydła z góry 
 
 
 
-12-8. Proporcje swobodnie latającego lub jednoczynnościowego zdalnie kierowanego modelu dolnopłatowego
-a — widok z boku, b — widok z góry, c — widok z przodu
+> 12-8. Proporcje swobodnie latającego lub jednoczynnościowego zdalnie kierowanego modelu dolnopłatowego
+> a — widok z boku, b — widok z góry, c — widok z przodu
 
 
 Konkretne propozycje nieco dalej. Wersja na uwięzi (rys. 12-9) powstaje przez wprowadzenie następujących zmian:
-— Zmniejszenie lub całkowite zlikwidowanie wzniosu skrzydła.
-— Zastosowanie steru wysokości wraz z mechanizmem napędzającym (orczyk i popychacz).
-— Przesunięcie środka ciężkości do przodu; nowy środek ciężkości powinien znajdować się w odległości 0—0,15 l od krawędzi natarcia.
-— Umieszczenie linek na poziomie środka ciężkości, dodanie prowadzenia na końcu skrzydła.
+* Zmniejszenie lub całkowite zlikwidowanie wzniosu skrzydła.
+* Zastosowanie steru wysokości wraz z mechanizmem napędzającym (orczyk i popychacz).
+* Przesunięcie środka ciężkości do przodu; nowy środek ciężkości powinien znajdować się w odległości 0—0,15 l od krawędzi natarcia.
+* Umieszczenie linek na poziomie środka ciężkości, dodanie prowadzenia na końcu skrzydła.
 
 
 
-12-9. Proporcje dolnopłatowego modelu na uwięzi
-a — widok z boku, b — widok z góry, c — widok z przodu
+> 12-9. Proporcje dolnopłatowego modelu na uwięzi
+> a — widok z boku, b — widok z góry, c — widok z przodu
 
 
 Ponadto wersja na uwięzi wymaga zastosowania odpowiednio mocniejszego silnika (patrz tablica 12.1) i mocniejszej konstrukcji. Zastosowanie dwuwypukłego (rys. 12-10) profilu o grubości około 12%, np. NACA 23012, poprawia zdecydowanie stateczność modelu i pozwala osiągnąć większą prędkość.
@@ -1165,26 +1158,26 @@ Wersja ta nadaje się szczególnie dobrze do zastosowania pływaków, a ponadto 
 
 
 
-12-11. Proporcje wieloczynnościowego modelu zdalnie kierowanego
-a — widok z boku, b — widok z góry
+> 12-11. Proporcje wieloczynnościowego modelu zdalnie kierowanego
+> a — widok z boku, b — widok z góry
 
 
 
 
-12-12. Profile dla modeli zdalnie kierowanych
+> 12-12. Profile dla modeli zdalnie kierowanych
 
 
 
 
-12-13. Proporcje modelu dwupłatowego o uniwersalnym zastosowaniu
-a — widok z boku, b — widok z góry, c — widok z przodu
+> 12-13. Proporcje modelu dwupłatowego o uniwersalnym zastosowaniu
+> a — widok z boku, b — widok z góry, c — widok z przodu
 
  
 
 ### Plany konstrukcyjne Wicherka
 
-Wicherek 10 [.png]
+> Wicherek 10 [.png]
 
-Wicherek U-25 [.png]
+> Wicherek U-25 [.png]
 
-Wicherek 25P [.png]
+> Wicherek 25P [.png]

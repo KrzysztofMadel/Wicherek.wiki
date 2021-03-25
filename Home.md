@@ -320,18 +320,18 @@ Statecznik (rys. 8-12) ma konstrukcję podobną jak skrzydło; wykonanie rysunk�
 
 Konstrukcja kadłuba (rys. 8-13) mimo że pozornie może się wydawać skomplikowana jest bardzo jednak prosta. Nietrudno zauważyć, że oprócz części nosowej obrys składa się z linii prostych, wyznaczonych charakterystycznymi punktami B, C, D, E, F.
 
-
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_13.png)
 
 > 8-13. Konstrukcyjny rysunek kadłuba (elementy narysowane liniami przerywanymi stosowane mogą być w modelach o rozmiarach „15”, „25” i „50”)
 
 
 Wykonanie rysunku montażowego podzielimy na kilka etapów (rys. 8-14 a, b, i c).
 
-
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_14.png)
 
 > 8-14. Zasada wykonania montażowego rysunku kadłuba
 
-
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_15.png)
 
 > 8-15. Kształt przedniej bocznej ścianki kadłuba
 
@@ -365,10 +365,11 @@ Cały model bez specjalnego wysiłku może być wykonany w ciągu 2 tygodni — 
 
 Rozpoczynamy od przygotowania kompletu żeberek do skrzydła. W tym celu należy przerysować dokładnie (za pomocą kalki technicznej) właściwy profil, nalepić na sklejkę i wykonać dokładny szablon. Za pomocą tego szablonu obrysowujemy żeberka na sklejce i następnie wycinamy. Wycinamy 22 żeberka ze sklejki 1 mm i 4 ze sklejki 1,5 mm. Żeberka wycinamy z pewnym zapasem (około 1 mm na stronę); z grubszej sklejki włośnicą, a nożyczkami z cieńszej. Można przy tym ułatwić sobie pracę; pociąć sklejkę nożem na cienkie paski i na każdym z nich wrysować po dwa żeberka (rys. 8-16). Wówczas linie wycinania mogą być proste, można użyć zwykłej piłki, a nawet wycinać po kilka żeberek jednocześnie.
 
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_17.png)
 
 > 8-16. Ułatwienia przy rysowaniu i wycinaniu żeberek
 
-
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_17.png)
 
 > 8-17. Sposób zmontowania bloku żeberek
 
@@ -377,7 +378,7 @@ Przygotowane żeberka składamy w jeden blok, zachowując kolejność podaną na
 
 Zmontowany blok obrabiamy bądź pilnikiem w imadle, bądź na papierze ściernym, tak aby obrys żeberek zrównał się z szablonem. Dokładność wykonania sprawdzamy za pomocą kątownika. W gotowym bloku należy następnie wyciąć i wypiłować nacięcia na krawędzie i dźwigary (rys. 8-19), tak aby przygotowane listewki pasowały z lekkim wciskiem.
 
-
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_19.png)
 
 > 8-19. Wykończenie boku żeberek oraz gotowe wyażurowane żeberko
 
@@ -385,10 +386,9 @@ Teraz blok rozbieramy, wyraźnie numerując kolejno zdejmowane żeberka. Kto chc
 
 Sposób montażu wyjaśnia rysunek 8-20 (poniższy):
 
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_20.png)
 
 > 8-20. Montaż skrzydła
-
- 
 
 A kolejność jest następująca:
 * układamy na rysunku dolny dźwigar i przymocowujemy go do deski za pomocą krawieckich szpilek, uważając, aby się nie powichrował;
@@ -400,9 +400,7 @@ Do wykończenia będzie należało (patrz rys. 8-11): przyklejenie przy czwartym
 
 Wykończone skrzydło widzimy na rysunku 8-21 (przed oklejeniem partii przy kadłubowej kartonem).
 
-
-
- 
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_21.png)
 
 Wykonanie statecznika poziomego przebiega analogicznie.
 
@@ -412,7 +410,7 @@ Pierwszym etapem jest zmontowanie bocznych kratownic. Przygotowujemy sobie dwie 
 
 W międzyczasie wykonujemy prostokątne wręgi. Dla WICHERKA 10 i 25 posługujemy się gotowymi rysunkami wręg, które można przekalkować bądź nakleić na sklejkę. Dla innych wersji modelu wręgi trzeba narysować przez odpowiednie powiększenie podstawowych wymiarów WICHERKA10. Zasadę wyjaśnia rysunek 8-23. Następnie wręgi ażurujemy i wykonujemy wycięcia na zamocowanie ścianek bocznych, podłużnic górnych i żeber przykadłubowych tak, jak pokazano na rysunku.
 
-
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_23.png)
 
 > 8-23. Podstawowe wymiary oraz sposób wykreślania wręg kadłuba
 
@@ -421,32 +419,27 @@ Po odjęciu wyschniętych kratownic, rozdzieleniu (żyletką) i oczyszczeniu, mo
 
 W tym celu należy sobie przygotować odpowiednią liczbę równo przyciętych patyczków 3x3 mm o długości 36 mm każdy (40 mm minus dwie grubości podłużnic). Równe przycięcie rozpórek ułatwi nam prosty przyrząd pokazany na rysunku 8-24. Tak przygotowane rozpórki wklejamy kolejno pomiędzy kratownice w punktach, gdzie znajdują się węzły (połączenia listewek na kratownicy), rys. 8-25.
 
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_24.png)
 
+> 8-24. Praktyczny sposób równego przycinania rozpórek.
 
-> 8-24. Praktyczny sposób równego przycinania rozpórek
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_25.png)
 
-
-
-> 8-25. Sposób i miejsce wklejenia poprzecznych rozporek
-
- 
+> 8-25. Sposób i miejsce wklejenia poprzecznych rozporek.
 
 Montaż możemy przeprowadzić na desce, przymocowując do niej kratownice na ich dolnej, płaskiej powierzchni, w odstępie ściśle równym długości rozporek. Wklejamy wpierw dolne rozpórki, a potem górne, związując wolne podłużnice nićmi lub gumkami, aby klejenie nie rozpadło się.
 
 W trakcie montażu rozpórek zaklejamy w kadłubie również statecznik pionowy, który w formie płaskiej kratownicy należy wcześniej zmontować. Krawędź natarcia, dźwigar i krawędź spływu statecznika powinny być przyklejone do poprzecznych rozpórek kadłuba zarówno u góry, jak i dołu, co jest widoczne na rysunku 8-26. Wklejając statecznik pionowy należy zwrócić specjalną uwagę, aby zakleić go ściśle w osi kadłuba i dokładnie pionowo. Podobnie jak przy kratownicach, klejenie należy po wyschnięciu raz jeszcze poprawić.
 
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_26.png)
 
-
-> 8-26. Sposób zamontowania statecznika pionowego
-
- 
+> 8-26. Sposób zamontowania statecznika pionowego.
 
 Ostateczne wykończenie kadłuba (patrz rys. 8-14) polega na:
 * wklejeniu kołków mocujących skrzydło (najlepiej z bambusu).
 * wklejeniu podpórki pod statecznik poziomy (balsa, korek) i oprofilowaniu jej z boku dodatkowymi listewkami,
 * zaklejeniu kołeczków na gumki mocujące statecznik (sosna).
 
- 
 
 ### Montaż i sprawdzenie konstrukcji
 
@@ -456,18 +449,15 @@ Podwozie (rys. 8-27) nie jest zbyt skomplikowane. Golenie wykonujemy z blachy du
 
 Oprócz goleni należy wykonać również łącznik. który wiążąc obie golenie zabezpiecza tym samym kadłub przed rozerwaniem. Schemat montażowy podwozia podany jest na rysunku 8-28. Golenie przykręcamy do bocznych ścianek kadłuba za pomocą czterech śrubek. Łącznik i nakrętki można zakleić w kadłubie, co umożliwi łatwe odejmowanie podwozia po oklejeniu modelu. Odpowiednie przygięcie blach ułatwia ustawienie właściwego rozstawu kół podwozia. W razie braku blachy duralowej całe podwozie można wykonać z drutu (rys. 8-29). Sposób jest bardzo prosty, szprychy rowerowe są łatwe do nabycia.
 
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_27.png)
 
 > 8-27. Główne podwozie Wicherka
 
- 
-
-
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_28.png) 
 
 > 8-28. Montażowy schemat podwozia wykonanego z blachy duralowej
 
- 
-
-
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_29.png) 
 
 > 8-29. Sposób wykonania głównego podwozia z drutu stalowego:
 > a — jednogoleniowego do małych modeli,
@@ -482,7 +472,7 @@ Zbiornik paliwa, o pojemności około 2 cm³ na każdy 1 cm³ silnika, można wy
 
 Aby zamontować skrzydła, musimy wykonać zastrzały. Ich konstrukcja i wykonanie są bardze proste — rysunek 8-33 wyjaśnia to całkowicie, jedna końcówka zastrzału (ta z blaszką) przykręcona jest na stałe (śrubką do drewna) do kołka zaklejonego w skrzydle, druga natomiast wchodzi w otworek wykonany w bocznej ściance kadłuba.
 
-
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_30.png)
 
 > 8.30. Schemat montażu silnika
 

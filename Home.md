@@ -653,9 +653,9 @@ Druga faza — to uszczelnienie, które trzeba przeprowadzić niezależnie od te
 
 Jeśli model nie był zbyt mocno pomalowany, można go pomalować raz jeszcze Cellonem z niewielkim dodatkiem oleju rycynowego (czyni powłokę bardziej elastyczną).
 
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/9_06.png) 
 
-
-> 9-6. Konstrukcja pływaków (wymiary dla wersji 10) A-A1 — pływak zwykły, A-A2 — pływak ze skośnym dnem
+> 9-6. Konstrukcja pływaków (wymiary dla wersji 10): A-A1 — pływak zwykły, A-A2 — pływak ze skośnym dnem.
 
 Teraz możemy przystąpić do budowy pływaków. Jak widzimy na rysunku 9-6, konstrukcja ich jest bardzo prosta. Tworzą je dwie płaskie sklejkowe ścianki, połączone rozpórkami. W miejscach przewidzianych na zamocowanie, konstrukcja wzmocniona jest wręgami, ścianki boczne są dla lekkości wyażurowane. Ich obrys można łatwo przenieść na papier w skali naturalnej, posługując się siatką kratek naniesioną na rysunek. Pływaki można dostosować do modeli różnych rozmiarów korzystając z tablicy 9.1. Tablica ta uwzględnia również materiały.
 
@@ -677,15 +677,15 @@ Znacznie lepsze właściwości mają pływaki z dnem o przekroju trójkątnym �
 
 Zamocowanie pływaków do modelu możemy rozwiązać w dwojaki sposób, zależnie od tego, czy model miał podwozie wykonane z blachy, czy też z drutu. W pierwszym przypadku mocujemy pływaki tak, jak przedstawiono na rysunku 9-7a, przykręcając golenie podwozia wprost do pływaka (w miejscu zaklejenia klocków) za pomocą śrubek do drewna. Golenie tylne i połączenia między pływakami wykonujemy z pasków sztywnej blachy duralowej i mocujemy do kadłuba paskami gumy, zaczepiając je o specjalnie w tym celu wklejony kółeczek.
 
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/9_07.png) 
 
-
-> 9-7. Zamocowanie pływaków do kadłuba Wicherka W
-> a — dla Wicherka 5W i 10W, b — dla większych modeli
+> 9-7. Zamocowanie pływaków do kadłuba Wicherka W:
+> a — dla Wicherka 5W i 10W, b — dla większych modeli.
 
 
 Zamocowanie tego typu jest korzystne dla niedużych lekkich modeli. W drugim przypadku, kiedy mamy do czynienia z większym modelem, lepiej stosować golenie z drutu (rys. 9-7b), który wówczas przechodzi na wylot poprzez kołki zaklejone w pływakach. Połączenie pomiędzy pływakami jest konieczne, ponieważ usztywnia całość i zabezpiecza przed „rozjeżdżaniem” się pływaków na wodzie. Można je stosować nawet do małych modeli. Wykonując golenie trzeba zachować dostateczna odległość górnej powierzchni pływaka od śmigła. Dla WICHERKA 10H odległość ta powinna wynosić co najmniej 50 mm. Pływaki należy ustawić tak, jak pokazuje rysunek 9-8. Ważne jest, aby stopień (redan) wysunięty był nieco (około 10% cięciwy skrzydła) przed środek ciężkości — ułatwia to oddzielenie się modelu od lustra wody.
 
-
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/9_08.png) 
 
 > 9-8. Ustawienie pływaków oraz dodatkowa powierzchnia ustateczniająca.
 
@@ -700,24 +700,22 @@ W lecie kałuże na ogół wysychają i wówczas musimy szukać naturalnych zbio
 
 Przed startem należy model postawić na wodzie i sprawdzić, czy zajmuje on właściwą pozycję. Prawidłowa pozycja pokazana jest na rysunku 9-9. Charakteryzuje się ona tym, że model ustawia się pod dodatnim kątem w stosunku do powierzchni wody, a końce pływaków zanurzają się głębiej niż ich przód, jeśli pozycja modelu jest nieprawidłowa, oznacza to, że tylne golenie podwozia są źle. dobrane; jeśli model trzyma ogon zbyt wysoko, golenie należy skrócić przy sytuacji odwrotnej — zrobić nowe, dłuższe.
 
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/9_09.png)  
 
-
-> 9-9. Prawidłowa pozycja modelu na wodzie
-
+> 9-9. Prawidłowa pozycja modelu na wodzie.
 
 Przy starcie z wody nie można rozpoczynać lotów od najmniejszych obrotów silnika, ponieważ zbyt mały ciąg śmigła nie pozwoli modelowi na oderwanie się od wody. Obroty silnika powinny być jak największe i z tego właśnie powodu oblatywaliśmy model przedtem szczegółowo przy startach z ręki, aby mieć pewność, że skoro oderwie się on od wody, nic nieprzewidywalnego w locie silnikowym już nie zajdzie. Po uregulowaniu obrotów silnika ustawiamy model na wodzie dokładnie pod wiatr i wypuszczamy bez popychania. Nie trzeba koniecznie czekać na pogodę bezwietrzną — model jest przecież oblatany, a lekki, nie porywisty wiaterek jest nawet pożądany, gdyż skraca rozbieg modelu i ułatwia oderwanie się od wody.
 
 Po krótkim rozbiegu pływaki wynurzają się z wody, a model ślizgając się po jej powierzchni nabiera odpowiedniej prędkości, odrywa się i rozpoczyna normalne wznoszenie. Okres ślizgania się (rys. 9-11 b) jest szczególnie ważny dla startu — jeżeli bowiem model nie będzie się ślizgał prawidłowo, start będzie utrudniony lub wręcz niemożliwy.
 
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/9_11.png)  
 
+> 9-11. Najważniejsze fazy startu z wody:
+> a — pływanie, b — ślizg na redanie, c — oderwanie.
 
-> 9-11. Najważniejsze fazy startu z wody
-> a — pływanie, b — ślizg na redanie, c — oderwanie
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/9_12.png)  
 
-
-
-> 9-12. Regulacja ustawienia pływaków
-
+> 9-12. Regulacja ustawienia pływaków.
 
 Uskok na dnie pływaka, zwany popularnie stopniem lub redanem, ma właśnie za zadanie ułatwić ślizg po wodzie. Dzięki niemu pod dno pływaków zostaje zassane powietrze, co ułatwia wynurzenie się pływaków i powoduje, że ślizgają się one dotykając powierzchni wody tylko końcami redanów. Z tej pozycji łatwiej jest modelowi odkleić pływaki od wody niż gdyby przylegały one całą powierzchnią. Prawidłowe „wyjście na stopień” — tak się bowiem to popularnie nazywa — zależy tylko od właściwego ustawienia pływaków i od mocy silnika napędowego.
 
@@ -737,9 +735,11 @@ Takie są ogólne zasady regulacji modelu na wodzie. Jeśli model i pływaki są
 
 Dorobienie pływaków nie jest zbyt trudne ani kłopotliwe, radości i dobrej zabawy jest za to później co niemiara.
 
-  
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/9_13a.png)  
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/9_13b.png)  
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/9_13c.png)  
 
-> 9-13. Piękne loty WICHERKA nad jeziorami mazurskimi. Zdjęcia przedstawiają zdalnie kierowaną wersję modelu
+> 9-13. Piękne loty WICHERKA nad jeziorami mazurskimi. Zdjęcia przedstawiają zdalnie kierowaną wersję modelu.
 
 
 ## Wicherek Z — wersja zimowa
@@ -791,19 +791,22 @@ Dla WICHERKA U (na uwięzi) również możemy sporządzić narty, stosując taki
 
 Start modelu na uwięzi ze śniegu jest bardzo ciekawy i dostarcza wiele emocji, zwłaszcza wtedy gdy śnieg jest puszysty. Model zapada się w puchu, wznieca tumany śnieżnego pyłu, rozpędza się, ślizga po powierzchni sypkiego śniegu, ścina śmigłem nierówności... jeszcze chwila — minimalnie ściągnięcie steru — i jest już w powietrzu.
 
-   
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/9_14_a.png)
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/9_14_b.png)
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/9_14_c.png)
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/9_14_d.png)
 
 > 9-14. Zimowa wersja WICHERKA
 > a — początek rozbiegu, b — moment startu, c — start, d — powrót po locie
 
-
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/9_15.png)
 
 > 9-15. Konstrukcja oraz zamocowanie nart przednich i płozy ogonowej
 
 
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/9_16.png)
+
 > 9-16. Zasadnicze wymiary oraz wykonanie narty
-
-
 
  
 
@@ -827,23 +830,23 @@ Wykonanie czuba jest bardzo proste. Możemy go zrobić z jakiegokolwiek drewna, 
 
 Tak wykonany czub jest jednak zbyt lekki, aby mógł sam zrównoważyć brak silnika i podwozia i dlatego trzeba wykonać w nim komorę na pomieszczenie wyważającego balastu. Jak zrobić to najprościej, pokazuje rysunek 9-20.
 
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/9_20.png)
 
-
-> 9-20. Wykonanie czuba
+> 9-20. Wykonanie czuba.
 
 
 Pozostaje jeszcze wykonać u góry nieduży otworek do napełniania balastem i czub jest gotowy. Wkładamy go pomiędzy dwie przednie ścianki kadłuba i przykręcamy z każdej strony za pomocą trzech małych wkrętów do drewna (rys. 9-21).
 
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/9_21.png)
 
-
-> 9-21. Zamocowanie czuba w kadłubie modelu
+> 9-21. Zamocowanie czuba w kadłubie modelu.
 
 
 Kto nie planuje w przyszłości zastosowania silnika, może po prostu wkleić czub na stałe. Płozę (rys. 9-22) możemy wykonać z drutu stalowego lub z bambusa. Jej przedni koniec jest lekko zagięty i włożony w skośny otwór, który należy wywiercić w czubie od spodu. Z drugiej strony płoza opiera się na wsporniku z grubszej sklejki i razem z nim przywiązana jest nićmi do dolnej poprzeczki wręgi 3 lub do łącznika z blachy duralowej, wykonanego jak dla wersji silnikowej.
 
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/9_22.png)
 
-
-> 9-22. Konstrukcja i zamocowanie płozy
+> 9-22. Konstrukcja i zamocowanie płozy.
 
 
 Połączenie wspornika z wręgą i miejsce związania zaklejamy. Wspornik i płozę należy tak dopasować, aby pomiędzy płozą a dnem kadłuba utworzyła się 10-milimetrowa szczelina, która pozwoli na uginanie się płozy i zapewni tym samym dobrą amortyzację. Płoza powinna wystawać około 15 mm poza wspornik, dzięki czemu powstanie zaczep, którego będziemy później używali przy starcie z holu. Aby poprawić własności lotne modelu, szczególnie na holu, dobrze jest przykleić na końcu kadłuba płetwę (patrz rys. 9-8 — Wersja wodna WICHERKA).
@@ -876,9 +879,9 @@ Teraz już wszystko jest w porządku. Dajemy znak pomocnikowi i rozpoczynamy sta
 
 Jak szybko i jak długo należy biec przy wypuszczeniu? Zależy to wyłącznie od szybkości wiatru i ciężaru (obciążenia) modelu — przy silnym wietrze wystarczy (stojąc) otworzyć rękę aby model wystartował w ciszy trzeba się trochę rozpędzić. W momencie wypuszczenia nie trzeba modelu ani popychać, ani wyrzucać do góry. Wystarczy zwolnić uchwyt dłoni, a nawet można lekko pociągnąć model w dół. Pomocnik powinien uważać aby nie biec szybciej od holującego i nie zwolnić naciągu holu gdyż spowoduje to wyczerpanie się modelu zaraz po starcie. Przebieg holowania (rys. 9-28) można podzielić na trzy zasadnicze fazy, zakładając, że holowanie odbywa się podczas małego wiatru lub bezwietrznej pogody.
 
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/9_28.png)
 
-
-> 9-28. Klasyczny przebieg holowania modelu szybowca
+> 9-28. Klasyczny przebieg holowania modelu szybowca.
 
 
 — Pierwsza faza zaczyna się w momencie wypuszczania. Holującemu wydaje się, że model wzbija się jakoś „niemrawo” i słabo ciągnie za linkę. Jeżeli nie będziemy biegli dostatecznie prędko, model na kilku metrach wysokości wyczepi się samoczynnie. Jeżeli prędkość holowania jest wystarczająca lub jeśli ją zwiększymy widząc, że nie ma efektów, model przejdzie do drugiej fazy i rozpocznie strome wznoszenie — silnie ciągnąc za hol.
@@ -917,10 +920,10 @@ Na rysunku 12-1 są podane wyjściowe proporcje wszystkich części płatowca, n
 
 Jako wymiar podstawowy przyjęto cięciwę skrzydła (głębokość, szerokość) oznaczoną przez l. Od tego wymiaru uzależniona jest bezpośrednio wielkość pozostałych wymiarów modelu. Wymiar cięciwy skrzydła l ustalamy zależnie od tego, do jakich celów ma służyć model i jakim silnikiem będzie napędzany. Dobór cięciw do modeli różnych typów podaje (tablica 12.1).
 
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/12_01.png)
 
-
-> 12-1. Projektowe proporcje modelu samolotu
-> a — widok z boku, b — widok z góry, c — widok z przodu
+> 12-1. Projektowe proporcje modelu samolotu:
+> a — widok z boku, b — widok z góry, c — widok z przodu.
 
 
 > Tablica 12-1. Zalecane wymiary cięciwy szkrzydła dla modeli różnego typu
@@ -1021,10 +1024,9 @@ Przy projektowaniu modelu wszystkie wymienione wymagania muszą być spełnione.
 
 Wiemy już, że siła nośna skrzydła i statecznika poziomego zależy w znacznym stopniu od zastosowania odpowiedniego profilu. Dla zwykłych szkolno treningowych zastosowań wystarczą sprawdzone w WICHERKU bardzo dobre, a przy tym proste i łatwe do wykonania profile typu R 310 w skrzydle i R 308 w stateczniku poziomym. Długość profilu równa jest cięciwie skrzydła l lub statecznika l h i może być rozmaita, zależnie od tego, jaki rozmiar modelu wybierzemy (tabl. 12.1). Musimy więc opanować sztukę wykreślania profili o różnej długości. Zabieg jest bardzo prosty i rysunek 12-2 wyjaśnia go całkowicie.
 
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/12_02.png)
 
-
-> 12-2. Sposób wykreślania płasko-wypukłych profili typu R
-
+> 12-2. Sposób wykreślania płasko-wypukłych profili typu R.
 
 Kolejność postępowania jest następująca:
 * na dużym kawałku sztywnego papieru rysujemy odcinek równy długości profilu l,
@@ -1035,18 +1037,18 @@ Kolejność postępowania jest następująca:
 
 Projektując indywidualnie, w przypadku gdy chcemy rozszerzyć zakres zastosowania modelu lub nadać mu bardziej wyczynowy charakter, możemy oczywiście zastosować inne profile zarówno do skrzydła, jak i do statecznika poziomego. Zmiany te będą polegały przede wszystkim na zastosowaniu bardziej wklęsłego profilu skrzydła w przypadku, gdy chcielibyśmy uzyskać mniejszą prędkość lotu (na przykład przy szybowcu termicznym), a dwuwypukłego dla szybszych modeli na uwięzi i modele zdalnie kierowanych. W obu przypadkach profil statecznika poziomego powinien być zmieniony nie na nośny, oparty na tej samej zasadzie co płaskowypukłe profile R, tylko na symetryczny. Zasada wykreślenia takiego profilu (profil R 304-4) o grubości 8% pokazana jest na rysunku 12-3.
 
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/12_03.png)
 
-
-> 12-3. Sposób wykreślania profilu symetrycznego typu R
+> 12-3. Sposób wykreślania profilu symetrycznego typu R.
 
 
 ### Sylwetka modelu
 
 Czy tylko taki model, jak na rysunku 12-1 będzie dobrze latał? Niekoniecznie. Zachowując podane proporcje można sobie pozwolić na dość znaczną modyfikację zewnętrznego wyglądu modelu. Kilka spośród wielu możliwości pokazuje rysunek 12-4.
 
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/12_04.png)
 
-
-> 12-4. Zasady przekształcania sylwetki modelu
+> 12-4. Zasady przekształcania sylwetki modelu.
 
 
 Na rysunku 12-4a przedstawiona jest podstawowa sylwetka modelu. Silnik umieszczony jest cylindrem do góry. Cylinder wystaje na zewnątrz kadłuba i jest nieprofilowany. Model ma prostą konstrukcję. Charakterystyczne jest umieszczenie statecznika pionowego z przodu, przed statecznikiem poziomym, dzięki czemu, jak wiemy, zamocowanie tego ostatniego jest bardzo proste. Sylwetka modelu jest prosta, miła dla oka.
@@ -1061,14 +1063,14 @@ Zarówno w miniaturowym, jak i prawdziwym lotnictwie podstawowa konstrukcja jest
 
 Wersja szybowcowa (rys. 12-5) [Wicherek S – szybowiec] powstaje po odjęciu podwozia i silnika. Brak podwozia powinien być zastąpiony płozą do lądowania, zakończoną haczykiem do startu z holu. Brak silnika należy zrównoważyć odpowiednim balastem, aby położenie środka ciężkości nie uległo zmianie. Dla pomieszczenia balastu model musi być zaopatrzony w odpowiedni czub. Wersja szybowcowa powinna być tak opracowana, aby istniała możliwość wmontowania silnika. Jest to szczególnie istotne dla tych modelarzy, którzy nie dysponują na razie odpowiednią sumą pieniędzy na zakup silnika.
 
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/12_05.png)
 
-
-12-5. Proporcje modelu szybowca oraz możliwości powiększenia wydłużenia skrzydła
-a — widok z boku, b — widok z góry, c — widok z przodu
+12-5. Proporcje modelu szybowca oraz możliwości powiększenia wydłużenia skrzydła:
+a — widok z boku, b — widok z góry, c — widok z przodu.
 
 
 Jeżeli planujemy, że model będzie użyty do startów zawodniczych, na przykład w zawodach zdalnie kierowanych modeli szybowców zboczowych, właściwości aerodynamiczne modelu mogą być stosunkowo łatwo poprawione. Uzyskuje się to przez:
-* Zwiększenie wydłużenia i powierzchni skrzydła przez dodanie do standardowego płata zbieżnych tarpezowych końcówek o proporcjach takich, jak na szkicu (zaznaczono linią przerywaną).
+* Zwiększenie wydłużenia i powierzchni skrzydła przez dodanie do standardowego płata zbieżnych trapezowych końcówek o proporcjach takich, jak na szkicu (zaznaczono linią przerywaną).
 * Odpowiednie zwiększenie powierzchni stateczników poziomego (kosztem wydłużenia) i pionowego (jak na rysunku).
 * Ewentualne oprofilowanie i przedłużenie przodu kadłuba dla zmniejszenia oporu i ułatwienia wyważenia modelu za pomocą ciężaru wyposażenia.
 * Zastosowanie (niekonieczne) innych profili do skrzydła, na przykład:
@@ -1077,20 +1079,19 @@ Jeżeli planujemy, że model będzie użyty do startów zawodniczych, na przykł
 
 > \* Ze względów technicznych na rys. podano profile o cięciwie 180 mm. Należy je stosować zamiast profili cięciwy dł. 200 mm.
 
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/12_07.png)
 
-
-> Rys 12-7. Profile wyczynowych szybowców
+> Rys 12-7. Profile wyczynowych szybowców.
 
 
 — Przy modelu zdalnie kierowanym, szczególnie szybszym, profil statecznika należy zmienić na symetryczny — R 304-4, a środek ciężkości przesunąć o 0,1 l do przodu.
 
 Wersja dolnopłatowa (rys. 12-8) powstaje przez przeniesienie skrzydła z góry i umieszczenie go u dołu kadłuba. W przypadku modelu swobodnie latającego dla zachowania stateczności konieczne jest zwiększenie wzniosu skrzydła o około 2°. Wersję dolnopłatowa można polecić do modeli na uwięzi (możliwość prowadzenia linek w skrzydle) oraz zdalnie kierowanych (szczególnie wielokanałowych).
 
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/12_08.png)
 
-
-> 12-8. Proporcje swobodnie latającego lub jednoczynnościowego zdalnie kierowanego modelu dolnopłatowego
-> a — widok z boku, b — widok z góry, c — widok z przodu
-
+> 12-8. Proporcje swobodnie latającego lub jednoczynnościowego zdalnie kierowanego modelu dolnopłatowego:
+> a — widok z boku, b — widok z góry, c — widok z przodu.
 
 Konkretne propozycje nieco dalej. Wersja na uwięzi (rys. 12-9) powstaje przez wprowadzenie następujących zmian:
 * Zmniejszenie lub całkowite zlikwidowanie wzniosu skrzydła.
@@ -1098,18 +1099,16 @@ Konkretne propozycje nieco dalej. Wersja na uwięzi (rys. 12-9) powstaje przez w
 * Przesunięcie środka ciężkości do przodu; nowy środek ciężkości powinien znajdować się w odległości 0—0,15 l od krawędzi natarcia.
 * Umieszczenie linek na poziomie środka ciężkości, dodanie prowadzenia na końcu skrzydła.
 
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/12_09.png)
 
-
-> 12-9. Proporcje dolnopłatowego modelu na uwięzi
-> a — widok z boku, b — widok z góry, c — widok z przodu
-
+> 12-9. Proporcje dolnopłatowego modelu na uwięzi:
+> a — widok z boku, b — widok z góry, c — widok z przodu.
 
 Ponadto wersja na uwięzi wymaga zastosowania odpowiednio mocniejszego silnika (patrz tablica 12.1) i mocniejszej konstrukcji. Zastosowanie dwuwypukłego (rys. 12-10) profilu o grubości około 12%, np. NACA 23012, poprawia zdecydowanie stateczność modelu i pozwala osiągnąć większą prędkość.
 
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/12_10.png)
 
-
-12-10. Profile dla modeli na uwięzi
-
+12-10. Profile dla modeli na uwięzi.
 
 Można też zastosować dwuwypukły profil typu R. na przykład R 310-5, jak na planie WICHERKA U.
 
@@ -1121,22 +1120,19 @@ Wersja dwupłatowa (rys. 12-13) utworzona przez dodanie dolnego skrzydła może 
 
 Wersja ta nadaje się szczególnie dobrze do zastosowania pływaków, a ponadto może być wykorzystywana do nauki akrobacji, zarówno modelem na uwięzi, jak i zdalnie kierowanym. W tym przypadku profil powinien być zmieniony na gruby dwuwypukły, n p. NACA 2415 do akrobacji podstawowej lub symetryczny o grubości 15—18% do pełnej akrobacji (patrz rys. 12-12). Profil symetryczny można łatwo zaprojektować z dwóch profili typu R 308.
 
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/12_11.png)
 
+> 12-11. Proporcje wieloczynnościowego modelu zdalnie kierowanego:
+> a — widok z boku, b — widok z góry.
 
-> 12-11. Proporcje wieloczynnościowego modelu zdalnie kierowanego
-> a — widok z boku, b — widok z góry
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/12_12.png)
 
+> 12-12. Profile dla modeli zdalnie kierowanych.
 
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/12_13.png)
 
-
-> 12-12. Profile dla modeli zdalnie kierowanych
-
-
-
-
-> 12-13. Proporcje modelu dwupłatowego o uniwersalnym zastosowaniu
-> a — widok z boku, b — widok z góry, c — widok z przodu
-
+> 12-13. Proporcje modelu dwupłatowego o uniwersalnym zastosowaniu:
+> a — widok z boku, b — widok z góry, c — widok z przodu.
  
 
 ### Plany konstrukcyjne Wicherka

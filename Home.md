@@ -19,9 +19,9 @@ WICHEREK nie jest modelem zawodniczym, został pomyślany i zaprojektowany jako 
 
 WICHEREK jest kadłubowym górnopłatem o sylwetce samolotu sportowego. Ma przestrzenny kadłub o prostokątnym przekroju i jednakowej szerokości oraz proste prostokątne płaszczyzny nośne. Mimo swojej prostoty model jest całkowicie rozbieralny. Wsparte zastrzałami i elastycznie zamocowane połówki skrzydeł dają się łatwo odejmować, podobnie jak statecznik poziomy, który spoczywa bezpośrednio na kadłubie i jest doń zamocowany za pomocą gumy. Mimo że WICHEREK może być budowany w różnych rozmiarach i odmianach, jego wersją podstawową jest model przeznaczony nominalnie do napędu silnikiem o pojemności 1 cm³. Ta wersja, oznaczona WICHEREK 10, pozwala bowiem w maksymalnym stopniu na wykorzystanie wszystkich zalet prostej konstrukcji tego samolociku.
 
-![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_2.png)
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_02.png)
 
-8-2. WICHEREK 10 w trzech rzutach (w nawiasach wymiary WICHERKA 15)
+8-2. WICHEREK 10 w trzech rzutach (w nawiasach wymiary WICHERKA 15).
 
 Zasadnicze wymiary WICHERKA 10 podane są na rysunku 8-2, który przedstawia model w trzech podstawowych rzutach: w widoku (rzucie) z boku, z góry i z przodu, jest to wygodny sposób poglądowego przedstawiania ogólnej sylwetki samolotu i większość opisów technicznych posługuje się taką właśnie dokumentacją. Dane techniczne WICHERKA 10 są następujące:
 
@@ -58,7 +58,7 @@ WICHEREK 10 jest jednym z pięciu przedstawicieli licznej rodziny. Rodzina WICHE
 
 Możliwości te przedstawione są na rysunku 8.3, a podstawowe dane techniczne całej rodziny zawiera tablica 8.1. WICHERKA 10 już poznaliśmy, omówimy więc pozostałe modele.
 
-> Tablica 8.1. Podstawowe dane techniczne modeli typu WICHEREK
+> Tablica 8.1. Podstawowe dane techniczne modeli typu WICHEREK.
 
 | Wersja modelu | Pojemność silnika (cm³) S / T / W | Cięciwa skrzydła (mm) | Rozpiętość (mm) | Powierzchnia całkowita (dm²) | Długość modelu (mm) | Ciężar bez wyposażenia (G) |
 | :------------ | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -75,9 +75,9 @@ Możliwości te przedstawione są na rysunku 8.3, a podstawowe dane techniczne c
 > T — zastosowanie treningowe — lekkie modele zdalnie kierowane;
 > W — zastosowanie wyczynowe — ciężkie modele zdalnie kierowane (wieloczynnościowe, hydro itp.).
 
-![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_3.png)
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_03.png)
 
-> 8.3. Rodzina modeli typu WICHEREK, porównanie pięciu podstawowych sylwetek
+> 8.3. Rodzina modeli typu WICHEREK, porównanie pięciu podstawowych sylwetek.
 
 WICHEREK 5 to malutki modelik kadłubowy o rozpiętości 880 mm. Może być napędzany najmniejszymi, produkowanymi obecnie silniczkami miniaturowymi o pojemności od 0,2 do 0,5 cm³.
 
@@ -302,17 +302,13 @@ Wykonamy rysunki montażowe zasadniczych zespołów modelu, jak skrzydła, state
 
 Skrzydło ma dwie odejmowane symetryczne połowy. Na rysunku 8-11 przedstawiony jest konstrukcyjny i montażowy rysunek jednej połówki. Widać wyraźnie duże uproszczenie rysunku montażowego — jest to zwykły prostokąt, przedzielony poprzecznie równymi odstępami żeberek z zaznaczonym położeniem dźwigarów.
 
-
 ![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_11.png)
 
-> 8-11. Konstrukcyjny i montażowy rysunek skrzydła WICHERKA 10 (dane w nawiasach dotyczą WICHERKA 15)
-
+> 8-11. Konstrukcyjny i montażowy rysunek skrzydła WICHERKA 10 (dane w nawiasach dotyczą WICHERKA 15).
 
 ![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_12.png)
 
-> 8-12. Rysunki statecznika poziomego
-
- 
+> 8-12. Rysunki statecznika poziomego.
 
 Należy zwrócić uwagę, że WICHEREK 5 i WICHEREK 10 mają tylko przedni podwójny dźwigar. Większe modele mają dodatkowo wzmacniający dźwigar tylny, zaznaczony na rysunkach linią przerywaną. Wymiary podane na rysunkach dotyczą zasadniczej wersji WICHERKA 10. Dodatkowo na niektórych trudniejszych rysunkach, będą podane wymiary dla WICHERKA 15 w nawiasach. Chcąc zbudować inną wersję, należy brać wymiary podstawowe i mnożyć przez odpowiedni współczynnik podany wcześniej.
 
@@ -322,19 +318,18 @@ Konstrukcja kadłuba (rys. 8-13) mimo że pozornie może się wydawać skompliko
 
 ![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_13.png)
 
-> 8-13. Konstrukcyjny rysunek kadłuba (elementy narysowane liniami przerywanymi stosowane mogą być w modelach o rozmiarach „15”, „25” i „50”)
+> 8-13. Konstrukcyjny rysunek kadłuba (elementy narysowane liniami przerywanymi stosowane mogą być w modelach o rozmiarach „15”, „25” i „50”).
 
 
 Wykonanie rysunku montażowego podzielimy na kilka etapów (rys. 8-14 a, b, i c).
 
 ![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_14.png)
 
-> 8-14. Zasada wykonania montażowego rysunku kadłuba
+> 8-14. Zasada wykonania montażowego rysunku kadłuba.
 
 ![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_15.png)
 
-> 8-15. Kształt przedniej bocznej ścianki kadłuba
-
+> 8-15. Kształt przedniej bocznej ścianki kadłuba.
 
 * Rysujemy dwie prostopadłe osie x i y przecinające siew punkcie O; długość osi x powinna być co najmniej taka jak długość modelu. Teraz nanosimy na rysunek charakterystyczne punkty obrysu kadłuba: punkt A — leżący na osi y w odległości 50 mm od punktu O, punkt 6 — na osi x w odległości 195 mm; punkt C — w odległości 700 m i 20 mm ponad osią x, tuż obok, wyżej o 6 mm bliźniaczy punkt C1, punkt E na wysokości 100 mm ponad osią x i 120 mm odległy od osi y, punkt D o 150 mm oddalony od punktu E i położony o 10 mm od niego niżej oraz ostatni punkt F — położony 25 mm do przodu i poniżej od punktu E.
 
@@ -367,12 +362,11 @@ Rozpoczynamy od przygotowania kompletu żeberek do skrzydła. W tym celu należy
 
 ![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_17.png)
 
-> 8-16. Ułatwienia przy rysowaniu i wycinaniu żeberek
+> 8-16. Ułatwienia przy rysowaniu i wycinaniu żeberek.
 
 ![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_17.png)
 
-> 8-17. Sposób zmontowania bloku żeberek
-
+> 8-17. Sposób zmontowania bloku żeberek.
 
 Przygotowane żeberka składamy w jeden blok, zachowując kolejność podaną na rysunku 8-17, dodajemy po obu stronach dwa dokładnie obrobione szablony i wiercimy w całości dwa otwory o średnicy 3-4 mm na kołki mocujące. Jeżeli nie mamy wiertarki, możemy sobie poradzić bez niej, wykonując otwory w każdym żeberku osobno czworokątnym rozwiertaczkiem lub pilniczkiem, a następnie po złożeniu zbijamy blok żeberek za pomocą gwoździ lub drewnianych kołków.
 
@@ -380,7 +374,7 @@ Zmontowany blok obrabiamy bądź pilnikiem w imadle, bądź na papierze ścierny
 
 ![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_19.png)
 
-> 8-19. Wykończenie boku żeberek oraz gotowe wyażurowane żeberko
+> 8-19. Wykończenie boku żeberek oraz gotowe wyażurowane żeberko.
 
 Teraz blok rozbieramy, wyraźnie numerując kolejno zdejmowane żeberka. Kto chce, może żeberka wyażurować (oprócz grubszych żeberek przykadłubowych). Skrzydło będzie wówczas lżejsze, co polepszy osiągi modelu. Pozostaje nam jeszcze wycięcie sklejonych zakończeń i możemy przystąpić do montażu. Montujemy na desce montażowej.
 
@@ -388,7 +382,7 @@ Sposób montażu wyjaśnia rysunek 8-20 (poniższy):
 
 ![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_20.png)
 
-> 8-20. Montaż skrzydła
+> 8-20. Montaż skrzydła.
 
 A kolejność jest następująca:
 * układamy na rysunku dolny dźwigar i przymocowujemy go do deski za pomocą krawieckich szpilek, uważając, aby się nie powichrował;
@@ -412,8 +406,7 @@ W międzyczasie wykonujemy prostokątne wręgi. Dla WICHERKA 10 i 25 posługujem
 
 ![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_23.png)
 
-> 8-23. Podstawowe wymiary oraz sposób wykreślania wręg kadłuba
-
+> 8-23. Podstawowe wymiary oraz sposób wykreślania wręg kadłuba.
 
 Po odjęciu wyschniętych kratownic, rozdzieleniu (żyletką) i oczyszczeniu, możemy przystąpić do montowania kadłuba. Przede wszystkim należy dopasować i zakleić wręgi między bocznymi sklejkowymi ściankami kratownic oraz wkleić przykładłubowe żebra skrzydła. Teraz dopiero możemy przystąpić do wklejania rozpórek.
 
@@ -451,18 +444,17 @@ Oprócz goleni należy wykonać również łącznik. który wiążąc obie golen
 
 ![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_27.png)
 
-> 8-27. Główne podwozie Wicherka
+> 8-27. Główne podwozie Wicherka.
 
 ![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_28.png) 
 
-> 8-28. Montażowy schemat podwozia wykonanego z blachy duralowej
+> 8-28. Montażowy schemat podwozia wykonanego z blachy duralowej.
 
 ![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_29.png) 
 
 > 8-29. Sposób wykonania głównego podwozia z drutu stalowego:
 > a — jednogoleniowego do małych modeli,
-> b — dwugoleniowego do modeli większych
-
+> b — dwugoleniowego do modeli większych.
 
 Silnik zamocowany jest do kadłuba za pośrednictwem dwóch metalowych kątowników (blacha 1 mm — mosiężna lub żelazna), przykręconych śrubkami do konsolek i jedną śrubką do każdej ścianki bocznej (rys. 8-30). Takie zamocowanie pozwala na wygodną regulację kąta nachylenia silnika.
 
@@ -474,34 +466,29 @@ Aby zamontować skrzydła, musimy wykonać zastrzały. Ich konstrukcja i wykonan
 
 ![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_30.png)
 
-> 8.30. Schemat montażu silnika
-
+> 8.30. Schemat montażu silnika.
 
 Skrzydła mocujemy w następujący sposób: zakładamy skrzydła na kołki ustalające, haczyki łączymy gumą, następnie wkładamy końcówki zastrzałów w kadłub i również związujemy gumkami. Takie zamocowanie jest trwałe i elastyczne. Kontrola zamocowania przed oklejeniem modelu polega przede wszystkim na sprawdzeniu, czy kąty ustawienia obu płatów są jednakowe.
 
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_31.png)
 
+> 8-31. Silnik zamontowany w kadłubie modelu. Widoczny zbiorniczek paliwa, wykonany ze szklanej fiolki po lekarstwach.
 
-> 8-31. Silnik zamontowany w kadłubie modelu. Widoczny zbiorniczek paliwa, wykonany ze szklanej fiolki po lekarstwach
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_32.png)
 
-
-
-8-32. Kompletny, wyposażony kadłub WICHERKA 10
-
- 
+> 8-32. Kompletny, wyposażony kadłub WICHERKA 10.
 
 Kontrolujemy to patrząc na model z dużej odległości, od przodu. W przypadku gdy stwierdzimy różnice, należy je natychmiast usunąć. Kontrolujemy teraz (patrząc z boku) kąt nastawienia statecznika poziomego. Prawidłowe jego ustawienie powinno być mniej więcej równoległe do podłużnej osi kadłuba (patrz rys. 8-38). Sprawdzamy również (patrząc z przodu), czy wznios obu połówek płatków jest ten sam, czy statecznik pionowy jest ustawiony pionowo, a statecznik poziomy — poziomo.
 
-
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_33.png)
 
 > 8-33. Wykonanie zastrzałów i montaż skrzydeł:
 > a — zakładanie gumy łączącej skrzydła, 
-> b — dopasowanie i mocowanie zastrzałów
-
+> b — dopasowanie i mocowanie zastrzałów.
  
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_34.png)
 
-
-
-> 8-34. Kompletnie zmontowany model przygotowany do oklejania
+> 8-34. Kompletnie zmontowany model przygotowany do oklejania.
 
 Tak sprawdzona konstrukcja jest gotowa do pokrycia (rys. 8-34).
 
@@ -532,11 +519,9 @@ Pokrywanie papierem japońskim. Pokrycie z papieru japońskiego jest lżejsze, m
 * następnie przyklejamy papier do krawędzi i zanim Cellon wyschnie, naprężamy pokrycie, starając się usunąć podłużne fałdy, które mogą powstać przy przyklejaniu do żeber (należy to zrobić szybko, aby Cellon nie wysechł),
 * papieru japońskiego nie moczy się, oklejona powierzchnia gotowa jest do impregnacji.
 
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_35.png)
 
-
-> 8-35. Przebieg pokrywania skrzydła papierem
-
- 
+> 8-35. Przebieg pokrywania skrzydła papierem.
 
 Impregnacja. Najważniejszym zabiegiem, mającym na celu naprężenie pokrycia i uodpornienie go przed wpływami wilgoci, jest impregnacja. Polega ona na pomalowaniu oklejonych elementów Cellonem. Malujemy rzadkim Cellonem, używając do tego celu miękkiego pędzelka, najlepiej płaskiego. Grube pędzle do akwarelek również są bardzo dobre.
 
@@ -558,17 +543,13 @@ Można używać różnych farb, ale najpewniejszy jest zwyczajny, kolorowy, niec
 
 Oprócz tego będziemy mogli stosować malowanie całych powierzchni lakierami nitro rozmieszanymi w Cellonie. Malowanie takie wymaga jednak pewnej umiejętności — stosowania rzadkiego Cellonu i dużej ilości warstw, aby było efektowne. Praktykuje się je w zasadzie tylko wówczas, gdy papier, którym oklejaliśmy, jest bardzo brzydki, n p. zadrukowany papier japoński. Stosować należy farby dobrze kryjące lub proszek aluminiowy rozpuszczony w rzadkim Cellonie. Może on być używany jako lakier ozdobny, a także jako doskonały podkład pod inny kolorowy lakier nitro. Aby zabezpieczyć się przed pękaniem lakieru, można dodać do niego (dla uelastycznienia) odrobinę oleju rycynowego. Metody te, których możemy się uczyć już na WICHERKU, przydadzą się później przy modelach prawdziwych samolotów. Znaki i ozdoby możemy również malować lakierami nitro wprost na pocellonowanym pokryciu.
 
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_36.png)
 
+> 8-36. Kilka propozycji ozdobnego malowania modelu.
 
-> 8-36. Kilka propozycji ozdobnego malowania modelu
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_37.png)
 
- 
-
-
-
-> 8-37. Farbowanie papieru japońskiego
-
- 
+> 8-37. Farbowanie papieru japońskiego.
 
 Dobrze jest używać do tego celu lakieru do skór, który nie pęka. Lepiej jednak użyć gotowej kalkomanii.
 
@@ -582,18 +563,15 @@ Oklejony i pomalowany model należy zmontować. Przede wszystkim montujemy silni
 
 Po założeniu skrzydeł i statecznika sprawdzamy raz jeszcze cały model (rys. 8-38).
 
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_38.png)
 
-
-> 8-38. Sprawdzenie symetrii płaszczyzn nośnych oraz nieprawidłowości, które muszą być konieczne usunięte
-
+> 8-38. Sprawdzenie symetrii płaszczyzn nośnych oraz nieprawidłowości, które muszą być konieczne usunięte.
 
 Sprawdzamy przede wszystkim, czy płaszczyzny nośne są proste i dobrze ustawione oraz kontrolujemy położenie środka ciężkości, podpierając model pod skrzydłami, aż kadłub ustawi się poziomo (rys. 8-39). Prawidłowe wyważenie powinno się zawierać w granicach od 40—50% szerokości (cięciwy) skrzydła, co dla WICHERKA 10 daje odległość 60—75 cm od krawędzi natarcia. W przypadku gdyby środek ciężkości położony był dalej niż w połowie głębokości skrzydła, model należy wyważyć, przyklejając kawałek ołowiu (lub śrut ołowiany) w komorze silnikowej. Gdyby położenie środka ciężkości znalazło się zanadto z przodu, należy przykleić ciężarek (blaszkę) z tyłu kadłuba.
 
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_39.png)
 
-
-> 8-39. Sprawdzenie położenia środka ciężkości
-
- 
+> 8-39. Sprawdzenie położenia środka ciężkości.
 
 Dużo uwagi należy poświęcić na właściwy dobór liczby i naciągu gumek wiążących zamocowania zastrzałów. Używamy albo kilku pasemek (pętelek) z gumy 1x1 mm lub jednej pętelki z gumy 4x1 mm. Naciąg gumy powinien być tak dobrany, aby zamocowanie było mocne i jednocześnie elastyczne. Sprawdzamy to ujmując model za skrzydła i potrząsając nim silnie. Zamocowania powinny się lekko uginać, lecz nie mogą puścić. Do wykończenia będzie należało jeszcze przyklejenie małej klapki na krawędzi spływu statecznika pionowego. Klapka ta, o wymiarach 10x30 mm, może być wykonana z cienkiej blaszki lub z celuloidu.
 
@@ -616,26 +594,26 @@ W pogodny, możliwie bezwietrzny dzień jedziemy na lotnisko.
 
 Oblatywanie modelu rozpoczynamy od sprawdzenia lotu ślizgowego z ręki. Jeżeli śmigło jest drewniane, należy je zdjąć, aby się nie złamało.
 
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_40.png)
 
-
-> 8-40. Złożony model przygotowany do transportu
-
- 
+> 8-40. Złożony model przygotowany do transportu.
 
 Wypuszczamy model z rozbiegu — pod wiatr — skierowując maskę modelu lekko ku ziemi. Lot powinien być prosty, bez tendencji do zmiany kierunku i szybkości. Rysunek 8-41 wyjaśnia, jak należy trzymać model, jak wygląda wypuszczanie i jak powinien wyglądać lot. Jeżeli spostrzeżemy, tuż po wypuszczeniu, że model nie leci normalnie, można go ponownie złapać do ręki (rys. 8-42), pozwala na to mała prędkość WICHERKA. Dla pełnego bezpieczeństwa dobrze jest oblatywać model nad bujną trawą, która łagodzi ewentualne „upadki”.
 
-  
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_41_a.png)
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_41_b.png)
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_41_c.png)
 
 > 8-41. Oblatywanie modelu
-> a — tak należy trzymać model w chwili wypuszczania, b — tak należy wypuszczać, c — tak powinien wyglądać lot
+> a — tak należy trzymać model w chwili wypuszczania, b — tak należy wypuszczać, c — tak powinien wyglądać lot.
 
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_42.png)
 
+> 8-42. Model można złapać do ręki, gdy lot jest nieprawidłowy.
 
-> 8-42. Model można złapać do ręki, gdy lot jest nieprawidłowy
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_43.png)
 
-
-
-> 8-43. Pierwszy samodzielny lot silnikowy — sposób wypuszczenia modelu
+> 8-43. Pierwszy samodzielny lot silnikowy — sposób wypuszczenia modelu.
 
 Oto możliwe nieprawidłowości lotu ślizgowego i sposoby ich usunięcia.
 * Model ma tendencję do nurkowania i zachowuje się tak, jakby skrzydła nie niosły: wypuścić z większą prędkością, a jeżeli to nie skutkuje, podłożyć podkładkę (ze sklejki 1 mm) pod krawędź spływu statecznika poziomego; zabieg powtarzać aż do osiągnięcia poprawnego lotu,
@@ -650,11 +628,9 @@ W locie silnikowym możemy się spotkać z różnymi nieprawidłowościami.
 * Jeżeli zakręt modelu jest zbyt ciasny i połączony dodatkowo z obniżeniem lotu — oznacza to, że kąt skręcenia silnika w bok (w kierunku zgodnym z obrotami) jest zbyt mały i trzeba go powiększyć przez poluzowanie śrub bocznych i dalsze skręcenie silnika. Jeżeli silnik już nie daje się skręcić, trzeba podpiłować (iglakiem) otwory w zamocowaniu.
 * Jeśli zakręt jest zgodny z kierunkiem obrotów śmigła (rys. 8-44), oznacza to, że kąt bocznego skręcenia silnika jest zbyt duży i trzeba go koniecznie zmniejszyć.
 
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_44.png)
 
-
-> 8-44. Głęboki zakręt w kierunku zgodnym z obrotami śmigła jest niebezpieczny
-
- 
+> 8-44. Głęboki zakręt w kierunku zgodnym z obrotami śmigła jest niebezpieczny.
 
 Dopiero po prawidłowym uregulowaniu modelu przy małych obrotach silnika możemy je stopniowo zwiększać, co spowoduje, że model będzie szybciej nabierał wysokości. Może się jednak zdarzyć, że po zwiększeniu obrotów znów nastąpią zmiany kierunku lotu, trzeba je wówczas ponownie skorygować według poprzedniej zasady.
 
@@ -664,10 +640,9 @@ Gdy paliwo się wyczerpie i silnik zatrzyma się, model przechodzi do lotu śliz
 
 Po uzyskaniu pomyślnych wyników w lotach z ręki możemy spróbować startu samodzielnego. WICHEREK potrzebuje do tego kilku metrów względnie równego gruntu — startuje jak prawdziwy samolot, a wygląda to bardzo efektownie (rys. 8-46). Trzeba tylko przedtem dobrze ustawić kółka, aby model toczył się prosto, i wypuścić go dokładnie pod wiatr.
 
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_45.png)
 
-
-> 8-45. Regulacja krążenia modelu przez skośne ustawienie statecznika poziomego
-
+> 8-45. Regulacja krążenia modelu przez skośne ustawienie statecznika poziomego.
  
 
 ## Wersja wodna Wicherka

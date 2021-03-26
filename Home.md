@@ -60,20 +60,7 @@ Możliwości te przedstawione są na rysunku 8.3, a podstawowe dane techniczne c
 
 > Tablica 8.1. Podstawowe dane techniczne modeli typu WICHEREK.
 
-| Wersja modelu | Pojemność silnika (cm³) S / T / W | Cięciwa skrzydła (mm) | Rozpiętość (mm) | Powierzchnia całkowita (dm²) | Długość modelu (mm) | Ciężar bez wyposażenia (G) |
-| :------------ | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Wicherek 5** | 0,2 / 0,5 / 0,8 | 120 | 880 | 12,8 | 570 | 180 |
-| **Wicherek 10** | 0,5 / 0,8 / 1,0 | 150 | 1100 | 20,0 | 720 | 300 |
-| **Wicherek 15** | 1,0 / 1,5 / 2,0 | 190 (200)¹ | 1380 | 31,3 (32,0) | 900 | 550 |
-| **Wicherek 25** | 2,0 / 2,5 / 3,5 | 240 | 1760 | 51,3 | 1150 | 1000 |
-| **Wicherek 50** | 3,5 / 5,0 / 10,0 | 300 | 2220 | 80,0 | 1440 | 1800 |
-
-> ¹ Bardziej polecany wymiar cięciwy.
-
->  Oznaczenia:
-> S — zastosowanie szkolne — lekkie modele swobodnie latające;
-> T — zastosowanie treningowe — lekkie modele zdalnie kierowane;
-> W — zastosowanie wyczynowe — ciężkie modele zdalnie kierowane (wieloczynnościowe, hydro itp.).
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_01.png)
 
 ![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_03.png)
 
@@ -113,117 +100,7 @@ Tablica 8.2 umożliwi dobranie właściwych materiałów do wszystkich wersji WI
 
 > Tablica 8.2. Zastosowanie materiałów w konstrukcji modeli typu WICHEREK
 
-Materiał
-Zespół
-Nazwa części
-Wersja WICHERKA
-5
-10
-15
-25
-50
-25P i 50RC
-Listewki
-sosnowe
-[mm x mm]	skrzydło	krawędź natarcia
-pierwszy dźwigar (x2)
-drugi dźwigar
-krawędź spływu	
-2x2
-2x2
-—
-5x2
-5x3
-3x3
-—
-5x3
-5x3
-3x3
-5x3
-5x3
-5x3
-5x3
-10x3
-10x3
-10x3
-10x3
-20x2
-10x3
-jak w wersji
-25 i 50
-statecznik
-poziomy	krawędź natarcia
-dźwigar
-krawędź spływu	
-2x2
-2x2
-5x2
-3x3
-3x3
-5x3
-3x3
-5x3
-5x3
-5x3
-5x3
-10x3
-5x3
-10x3
-10x3
-statecznik
-pionowy	krawędź natarcia i spływu
-dźwigar i rozpórki	
-5x2
-2x2
-5x3
-3x3
-5x3
-3x3
-5x3
-10x3
-5x3
-10x3
-kadłub — podłużnice i rozpórki	
-2x2
-3x3
-3x3
-5x3
-5x3
-zastrzał	
-5x2
-5x3
-5x3
-10x3
-10x5
-Sklejka
-[mm]	skrzydło	żebra główne
-żebra pozostałe	
-1,0
-1,0
-1,5
-1,0
-1,5
-1,0
-2,0
-1,5
-4,0
-1,5
-dykta gosp.
-grubości
-3-5mm*
-kadłub	ścianki boczne i wręgi	
-1,0
-1,5
-1,5
-2,0
-4,0
-Blacha dural.
-[mm]	golenie podwozia	0,5—0,8	0,8—1,0	1,0—1,2	1,2—1,5	1,5—2,0	
-szprychy rowe-
-rowe 6 szt.
-
-> \* Zamiast dykty można stosować deseczki drewniane, tekturę, preszpan lub inne podobne materiały zastępcze.
-
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_02.png)
 
 Jak widzimy, do budowy modeli wystarczą najzwyklejsze krajowe materiały, listwy sosnowe, sklejka, druty. Ich kompletowanie nie powinno być zbyt kłopotliwe.
 

@@ -1141,8 +1141,8 @@ Wersja ta nadaje się szczególnie dobrze do zastosowania pływaków, a ponadto 
 
 ### Plany konstrukcyjne Wicherka
 
-> Wicherek 10 [.png]
+> [Wicherek 10](https://github.com/KrzysztofMadel/Wicherek/blob/main/wicherek10.png)
 
-> Wicherek U-25 [.png]
+> [Wicherek U-25](https://github.com/KrzysztofMadel/Wicherek/blob/main/wicherek25u.png)
 
-> Wicherek 25P [.png]
+> [Wicherek 25P](https://github.com/KrzysztofMadel/Wicherek/blob/main/wicherek25p.png)

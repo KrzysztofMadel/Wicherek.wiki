@@ -21,7 +21,7 @@ WICHEREK jest kadłubowym górnopłatem o sylwetce samolotu sportowego. Ma przes
 
 ![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_02.png)
 
-8-2. WICHEREK 10 w trzech rzutach (w nawiasach wymiary WICHERKA 15).
+> 8-2. WICHEREK 10 w trzech rzutach (w nawiasach wymiary WICHERKA 15).
 
 Zasadnicze wymiary WICHERKA 10 podane są na rysunku 8-2, który przedstawia model w trzech podstawowych rzutach: w widoku (rzucie) z boku, z góry i z przodu, jest to wygodny sposób poglądowego przedstawiania ogólnej sylwetki samolotu i większość opisów technicznych posługuje się taką właśnie dokumentacją. Dane techniczne WICHERKA 10 są następujące:
 
@@ -60,7 +60,7 @@ Możliwości te przedstawione są na rysunku 8.3, a podstawowe dane techniczne c
 
 > Tablica 8.1. Podstawowe dane techniczne modeli typu WICHEREK.
 
-![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_01.png)
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_01_t.png)
 
 ![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_03.png)
 
@@ -97,10 +97,9 @@ Poszczególne wersje WICHERKA, poczynając od wersji 5. a kończąc na wersji 50
 
 Tablica 8.2 umożliwi dobranie właściwych materiałów do wszystkich wersji WICHERKA.
 
-
 > Tablica 8.2. Zastosowanie materiałów w konstrukcji modeli typu WICHEREK
 
-![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_02.png)
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_02_t.png)
 
 Jak widzimy, do budowy modeli wystarczą najzwyklejsze krajowe materiały, listwy sosnowe, sklejka, druty. Ich kompletowanie nie powinno być zbyt kłopotliwe.
 
@@ -481,7 +480,7 @@ Wypuszczamy model z rozbiegu — pod wiatr — skierowując maskę modelu lekko 
 ![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_41_b.png)
 ![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_41_c.png)
 
-> 8-41. Oblatywanie modelu
+> 8-41. Oblatywanie modelu:
 > a — tak należy trzymać model w chwili wypuszczania, b — tak należy wypuszczać, c — tak powinien wyglądać lot.
 
 ![](https://github.com/KrzysztofMadel/Wicherek/blob/main/8_42.png)
@@ -532,19 +531,13 @@ Jeśli model nie był zbyt mocno pomalowany, można go pomalować raz jeszcze Ce
 
 ![](https://github.com/KrzysztofMadel/Wicherek/blob/main/9_06.png) 
 
-> 9-6. Konstrukcja pływaków (wymiary dla wersji 10): A-A1 — pływak zwykły, A-A2 — pływak ze skośnym dnem.
+> 9-6. Konstrukcja pływaków (wymiary dla wersji 10): A-A¹ — pływak zwykły, A-A² — pływak ze skośnym dnem.
 
 Teraz możemy przystąpić do budowy pływaków. Jak widzimy na rysunku 9-6, konstrukcja ich jest bardzo prosta. Tworzą je dwie płaskie sklejkowe ścianki, połączone rozpórkami. W miejscach przewidzianych na zamocowanie, konstrukcja wzmocniona jest wręgami, ścianki boczne są dla lekkości wyażurowane. Ich obrys można łatwo przenieść na papier w skali naturalnej, posługując się siatką kratek naniesioną na rysunek. Pływaki można dostosować do modeli różnych rozmiarów korzystając z tablicy 9.1. Tablica ta uwzględnia również materiały.
 
-> Tablica 9.1 Pływaki dla WICHERKA H — wymiary i materiały.
+> Tablica 9.1. Pływaki dla WICHERKA H — wymiary i materiały.
 
-|Wersja modelu|Pojem. silnika cm³|Długość pływaka mm|Rozmiar kratki mm|Sklejka na ścianki i wręgi mm|Rozmiar rozpórek mm| Pokrycie dna |
-|:---|:---:|:---:|:---:|:---:|:---:|:---:|
-|5H |0,5 |320 |8 |1,0 |2x2 |karton|
-|10H |1,0 |400	|10	|1,5	|3x3	|j.w.|
-|15H |1,5 |480	|12	|1,5	|3x3	|j.w.|
-|25H |2,5 |640	|16	|2,0	|3x5	|0,8 mm sklejka|
-|50H |5,0 |800	|20	|3,5	|3x5	|1,0 mm sklejka|
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/9_01_t.png)
 
 Szkielet pływaka sklejamy koniecznie klejem wodoodpornym (nitrocelulozowym). Po zmontowaniu należy przykleić do wręg klocki z lipiny lub buczyny, które będą stanowiły zamocowanie pływaka. Jeżeli przewidujemy podwozie z drutu, klocki trzeba przewiercić na średnicę równą średnicy drutu. Konstrukcję pływaka należy bardzo starannie i kilkakrotnie impregnować Cellonem, a wręgi, jeśli są ażurowane, zakleić papierem, dzięki czemu podzielimy pływak na kilka wodoszczelnych komór.
 
@@ -559,13 +552,11 @@ Zamocowanie pływaków do modelu możemy rozwiązać w dwojaki sposób, zależni
 > 9-7. Zamocowanie pływaków do kadłuba Wicherka W:
 > a — dla Wicherka 5W i 10W, b — dla większych modeli.
 
-
 Zamocowanie tego typu jest korzystne dla niedużych lekkich modeli. W drugim przypadku, kiedy mamy do czynienia z większym modelem, lepiej stosować golenie z drutu (rys. 9-7b), który wówczas przechodzi na wylot poprzez kołki zaklejone w pływakach. Połączenie pomiędzy pływakami jest konieczne, ponieważ usztywnia całość i zabezpiecza przed „rozjeżdżaniem” się pływaków na wodzie. Można je stosować nawet do małych modeli. Wykonując golenie trzeba zachować dostateczna odległość górnej powierzchni pływaka od śmigła. Dla WICHERKA 10H odległość ta powinna wynosić co najmniej 50 mm. Pływaki należy ustawić tak, jak pokazuje rysunek 9-8. Ważne jest, aby stopień (redan) wysunięty był nieco (około 10% cięciwy skrzydła) przed środek ciężkości — ułatwia to oddzielenie się modelu od lustra wody.
 
 ![](https://github.com/KrzysztofMadel/Wicherek/blob/main/9_08.png) 
 
 > 9-8. Ustawienie pływaków oraz dodatkowa powierzchnia ustateczniająca.
-
 
 Na tym praca się kończy — nasz wodny WICHEREK jest gotów do próbnych startów. Nową wersję WICHERKA trzeba raz jeszcze oblatać. Jest to konieczne, ponieważ zastosowanie dużych i ciężkich pływaków zmienia charakter modelu. Oblatania należy dokonać z ręki, najlepiej na trawiastej łące, która zapewni pływakom dostateczny poślizg podczas lądowania i zabezpieczy je przed obtarciem.
 
@@ -612,9 +603,9 @@ Takie są ogólne zasady regulacji modelu na wodzie. Jeśli model i pływaki są
 
 Dorobienie pływaków nie jest zbyt trudne ani kłopotliwe, radości i dobrej zabawy jest za to później co niemiara.
 
-![](https://github.com/KrzysztofMadel/Wicherek/blob/main/9_13a.png)  
-![](https://github.com/KrzysztofMadel/Wicherek/blob/main/9_13b.png)  
-![](https://github.com/KrzysztofMadel/Wicherek/blob/main/9_13c.png)  
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/9_13_a.png)  
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/9_13_b.png)  
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/9_13_c.png)  
 
 > 9-13. Piękne loty WICHERKA nad jeziorami mazurskimi. Zdjęcia przedstawiają zdalnie kierowaną wersję modelu.
 
@@ -631,26 +622,9 @@ Rysunek 9-15 przedstawia nam szczegóły konstrukcji i sposób zamocowania jedne
 
 Rozmiary nart zależne są oczywiście od wielkości i ciężaru modelu. Im model jest większy i cięższy, tym większe powinny mieć narty, aby nie zapadał się w śniegu. Rysunek 9-16 ilustruje konstrukcję narty oraz podaje jej zasadnicze wymiary. Korzystając z tablicy 9-2 możemy dobrać odpowiednie wymiary nart zależnie od tego, do jakiej wersji WICHERKA mają być przystosowane.
 
-> Tablica 9-2. Wymiary nart dla WICHERKA Z
+> Tablica 9-2. Wymiary nart dla WICHERKA Z.
 
-Wersja
-modelu	Pojem-
-ność
-silnika
-[cm³]	Narty przednie	Płoza tylna
-l
-[mm]	b
-[mm]	a
-[mm]	c
-[mm]	l
-[mm]	b
-[mm]
-5Z	0,5	130	25	60	10	50	25
-10Z	1,0	170	30	80	15	60	30
-15Z	1,5	220	40	100	20	80	40
-25Z	2,5	320	50	140	25	100	50
-50Z	5,0	380	65	160	30	130	65
-
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/9_02_t.png)
 
 Wykonanie narty jest bardzo proste. Należy ją skleić z dwóch pasków sklejki o grubości takiej jak na żeberka i szerokości b. Klejenie ułatwi nam prosty przyrząd pokazany również na rysunku 9-16, wykonany z kawałka deski. Kleimy na nim paski sklejkowe, przybijając je po prostu gwoździkami, aby podgięcia narty zostały zachowane. Po sklejeniu wyciągamy gwoździe, opiłowujemy nartę i po wycięciu odpowiedniego otworu zaklejamy sklejkowy wspornik (sklejka jak na wręgi lub lepiej grubsza). Narty można również wykonać z deseczki (balsowej lub lipowej). Płozę tylną można zrobić z kawałka balsy lub korka.
 
@@ -673,18 +647,16 @@ Start modelu na uwięzi ze śniegu jest bardzo ciekawy i dostarcza wiele emocji,
 ![](https://github.com/KrzysztofMadel/Wicherek/blob/main/9_14_c.png)
 ![](https://github.com/KrzysztofMadel/Wicherek/blob/main/9_14_d.png)
 
-> 9-14. Zimowa wersja WICHERKA
-> a — początek rozbiegu, b — moment startu, c — start, d — powrót po locie
+> 9-14. Zimowa wersja WICHERKA:
+> a — początek rozbiegu, b — moment startu, c — start, d — powrót po locie.
 
 ![](https://github.com/KrzysztofMadel/Wicherek/blob/main/9_15.png)
 
-> 9-15. Konstrukcja oraz zamocowanie nart przednich i płozy ogonowej
-
+> 9-15. Konstrukcja oraz zamocowanie nart przednich i płozy ogonowej.
 
 ![](https://github.com/KrzysztofMadel/Wicherek/blob/main/9_16.png)
 
-> 9-16. Zasadnicze wymiary oraz wykonanie narty
-
+> 9-16. Zasadnicze wymiary oraz wykonanie narty.
  
 
 ## Wicherek S — szybowiec
@@ -802,84 +774,9 @@ Jako wymiar podstawowy przyjęto cięciwę skrzydła (głębokość, szerokość
 > 12-1. Projektowe proporcje modelu samolotu:
 > a — widok z boku, b — widok z góry, c — widok z przodu.
 
+> Tablica 12-1. Zalecane wymiary cięciwy skrzydła dla modeli różnego typu
 
-> Tablica 12-1. Zalecane wymiary cięciwy szkrzydła dla modeli różnego typu
-
-Pojemność
-silnika
-[cm³]
-Cięciwa skrzydła l [mm]
-modele
-swobodnie
-latające
-modele na uwięzi
-modele kierowane
-szkolne
-treningowe
-akrobacyjne
-jednoczynnościowe
-treningowe
-wieloczynnościowe
-akrobacyjne
-0,5
-150—G
-—
-—
-—
-—
-—
-1,0
-200*—G
-—
-—
-—
-150—G, D
-120—B
-—
-1,5
-250—G
-120—G
-—
-—
-200*—G, D
-150—B
-—
-2,5
-—
-150—G
-120—D
-150—B
-240—G, D
-200*—B
-—
-5,0
-—
-—
-150—D
-200*—B
-300—G, D
-240 — B
-240—D
-200*—B
-7,0
-—
-—
-—
-200*—B
-300—G, D
-240—B
-300—D
-240—B
-10
-—
-—
-—
-—
-—
-300—D
-240—B
-> Oznaczenia: G — górnopłat, D — dolnopłat, B — dwupłat
-> * Zamiast cięciwy długości 200 mm można stosować cięciwę dł. 180 mm
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/12_01_t.png)
 
 Przy ustalaniu proporcji przyjęto następujące założenia i oznaczenia:
 * wymiar podstawowy — cięciwa skrzydła l
@@ -942,8 +839,8 @@ Wersja szybowcowa (rys. 12-5) [Wicherek S – szybowiec] powstaje po odjęciu po
 
 ![](https://github.com/KrzysztofMadel/Wicherek/blob/main/12_05.png)
 
-12-5. Proporcje modelu szybowca oraz możliwości powiększenia wydłużenia skrzydła:
-a — widok z boku, b — widok z góry, c — widok z przodu.
+> 12-5. Proporcje modelu szybowca oraz możliwości powiększenia wydłużenia skrzydła:
+> a — widok z boku, b — widok z góry, c — widok z przodu.
 
 
 Jeżeli planujemy, że model będzie użyty do startów zawodniczych, na przykład w zawodach zdalnie kierowanych modeli szybowców zboczowych, właściwości aerodynamiczne modelu mogą być stosunkowo łatwo poprawione. Uzyskuje się to przez:
@@ -952,16 +849,15 @@ Jeżeli planujemy, że model będzie użyty do startów zawodniczych, na przykł
 * Ewentualne oprofilowanie i przedłużenie przodu kadłuba dla zmniejszenia oporu i ułatwienia wyważenia modelu za pomocą ciężaru wyposażenia.
 * Zastosowanie (niekonieczne) innych profili do skrzydła, na przykład:
 * profilu E 385 dla modelu powolnego termicznego przeznaczonego do startu przy słabym wietrze lub
-* profilu E 387 dla modelu szybszego (zboczowego): profile te w naturalnej wielkości\* podane są na rysunku 12-7.
+* profilu E 387 dla modelu szybszego (zboczowego): profile te w naturalnej wielkości¹ podane są na rysunku 12-7.
 
-> \* Ze względów technicznych na rys. podano profile o cięciwie 180 mm. Należy je stosować zamiast profili cięciwy dł. 200 mm.
+> ¹ Ze względów technicznych na rys. podano profile o cięciwie 180 mm. Należy je stosować zamiast profili cięciwy dł. 200 mm.
 
 ![](https://github.com/KrzysztofMadel/Wicherek/blob/main/12_07.png)
 
 > Rys 12-7. Profile wyczynowych szybowców.
 
-
-— Przy modelu zdalnie kierowanym, szczególnie szybszym, profil statecznika należy zmienić na symetryczny — R 304-4, a środek ciężkości przesunąć o 0,1 l do przodu.
+* Przy modelu zdalnie kierowanym, szczególnie szybszym, profil statecznika należy zmienić na symetryczny — R 304-4, a środek ciężkości przesunąć o 0,1 l do przodu.
 
 Wersja dolnopłatowa (rys. 12-8) powstaje przez przeniesienie skrzydła z góry i umieszczenie go u dołu kadłuba. W przypadku modelu swobodnie latającego dla zachowania stateczności konieczne jest zwiększenie wzniosu skrzydła o około 2°. Wersję dolnopłatowa można polecić do modeli na uwięzi (możliwość prowadzenia linek w skrzydle) oraz zdalnie kierowanych (szczególnie wielokanałowych).
 

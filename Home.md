@@ -15,7 +15,7 @@ Jest w pełnym tego słowa znaczeniu uniwersalny. Może być budowany w dowolnyc
 
 WICHEREK nie jest modelem zawodniczym, został pomyślany i zaprojektowany jako model do zabawy — na wakacje nad wodę, w górach, w mieście i na wsi. Mimo to zdarzało się nieraz, że WICHEREK stawał na starcie i wygrywał w najcięższych warunkach nawet w takiej imprezie, jak Mistrzostwa Polski. Zawdzięcza to przede wszystkim swojej prostocie.
 
-### Charakterystyka modelu
+## Charakterystyka modelu
 
 WICHEREK jest kadłubowym górnopłatem o sylwetce samolotu sportowego. Ma przestrzenny kadłub o prostokątnym przekroju i jednakowej szerokości oraz proste prostokątne płaszczyzny nośne. Mimo swojej prostoty model jest całkowicie rozbieralny. Wsparte zastrzałami i elastycznie zamocowane połówki skrzydeł dają się łatwo odejmować, podobnie jak statecznik poziomy, który spoczywa bezpośrednio na kadłubie i jest doń zamocowany za pomocą gumy. Mimo że WICHEREK może być budowany w różnych rozmiarach i odmianach, jego wersją podstawową jest model przeznaczony nominalnie do napędu silnikiem o pojemności 1 cm³. Ta wersja, oznaczona WICHEREK 10, pozwala bowiem w maksymalnym stopniu na wykorzystanie wszystkich zalet prostej konstrukcji tego samolociku.
 
@@ -52,7 +52,7 @@ Tak jest też w istocie i to jest właśnie jego zaletą. Drobne niedokładnośc
 
 Radzę rozpocząć pracę od WICHERKA 10. Model w tym rozmiarze może być też przystosowany do lotów na uwięzi ze zwykłym popularnym silnikiem o pojemności 2,5 cm³. Jeśli nie mamy żadnego silnika, możemy zbudować na początek swobodnie latający szybowiec, a potem wyposażyć go w napęd, a nawet sterowanie.
 
-### Rodzina Wicherków
+## Rodzina Wicherków
 
 WICHEREK 10 jest jednym z pięciu przedstawicieli licznej rodziny. Rodzina WICHERKÓW została bowiem zaprojektowana w taki sposób, aby stworzyć możliwości wykonania modelu z dowolnego materiału, przystosowania go do dowolnego, znajdującego się akurat w naszym posiadaniu, silnika napędowego lub też aparatury sterującej.
 
@@ -83,7 +83,7 @@ Wszystkie modele z rodziny WICHERKÓW mają te same proporcje. Aby dobrać wła�
 
 Jak widzimy z zestawienia, WICHEREK 50 jest dwukrotnie większy niż WICHEREK 10, ma za to czterokrotnie większą powierzchnię i jeszcze większy ciężar (patrz tablica 8.1), musi mieć więc silnik w wersji swobodnie latającej o mocy co najmniej 4 — 5 razy większej niż WICHEREK 10, a więc silnik o pojemności 5 cm³.
 
-### Możliwości wykonywania modelu
+## Możliwości wykonywania modelu
 
 WICHEREK zbudowany jest wyłącznie z krajowych materiałów, bez użycia balsy. Do tego podstawowego założenia dostosowane zostały możliwie najprostsze i sprawdzone rozwiązania konstrukcyjne. Kadłub modelu tworzą dwie płaskie ścianki wykonane częściowo ze sklejki, częściowo z listewek (kratownica), połączone w części przedniej trzema prostokątnymi wręgami, a w tylnej rozporkami. Przednie ścianki sklejkowe tworzą zamocowanie dla silnika i podwozia, jedyną komplikacją przy budowie kadłuba jest ukośny kierunek zamontowania dwóch głównych wręg, dzięki temu jednak uzyskuje się estetyczny wygląd kabiny.
 
@@ -91,7 +91,7 @@ Skrzydła mają klasyczną żeberkową konstrukcję, dwupasmowy lekki dźwigar i
 
 Konstrukcja statecznika poziomego jest podobna — tyle że jednodźwigarowa.
 
-### Materiały konstrukcyjne
+## Materiały konstrukcyjne
 
 Poszczególne wersje WICHERKA, poczynając od wersji 5. a kończąc na wersji 50, różnią się znacznie zarówno ciężarem, jak wymiarami. Z tego powodu również i materiały są zróżnicowane: mocniejsze dla dużych modeli, a słabsze dla małych.
 
@@ -105,7 +105,7 @@ Jak widzimy, do budowy modeli wystarczą najzwyklejsze krajowe materiały, listw
 
 Do budowy poszczególnych wersji modelu potrzebne są następujące ilości podstawowych materiałów:
 
-#### Wicherek 5
+### Wicherek 5
 
 * listwy sosnowe 2x2 mm — 8 m
 * 5x2 mm — 3 m
@@ -116,7 +116,7 @@ Do budowy poszczególnych wersji modelu potrzebne są następujące ilości pods
 * albo szprychy rowerowe — 2 szt.
 * bibułka albo papier japoński — 3 ark.
 
-#### Wicherek 10
+### Wicherek 10
 
 * listewki sosnowe 3x3 mm — 10 m
 * 5x3 mm — 5 m
@@ -127,7 +127,7 @@ Do budowy poszczególnych wersji modelu potrzebne są następujące ilości pods
 * albo szprychy rowerowe — 2 szt.
 * bibułka lub papier japoński — 5 ark.
 
-#### Wicherek 15
+### Wicherek 15
 
 * listewki sosnowe 3x3 mm — 15 m
 * 5x3 mm — 7 m
@@ -139,7 +139,7 @@ Do budowy poszczególnych wersji modelu potrzebne są następujące ilości pods
 * papier japoński — 5 ark.
 * lub cienki papier pakowy Natron — 1 ark.
 
-#### Wicherek 25
+### Wicherek 25
 
 * listewki sosnowe 5x3 mm — 20 m
 * 10x3mm — 7 m
@@ -150,7 +150,7 @@ Do budowy poszczególnych wersji modelu potrzebne są następujące ilości pods
 * albo szprychy rowerowe — 6 szt.
 * papier pakowy Natron, cienki — 2 ark.
 
-#### Wicherek 50
+### Wicherek 50
 
 * listewki sosnowe 5x3 mm — 15 m
 * 10x3mm — 15 m
@@ -160,7 +160,7 @@ Do budowy poszczególnych wersji modelu potrzebne są następujące ilości pods
 * lub drut stalowy o średnicy 3 mm — 2 m
 * papier pakowy Natron gruby — 2 ark.
 
-#### Wicherek 25P
+### Wicherek 25P
 
 * listewki sosnowe 5x3 mm — 20 m
 * 10x3mm — 7 m
@@ -168,7 +168,7 @@ Do budowy poszczególnych wersji modelu potrzebne są następujące ilości pods
 * szprychy rowerowe o średnicy 2 mm — 6 szt.
 * papier pakowy Natron, gruby — 2 ark.
 
-### Rysunki montażowe
+## Rysunki montażowe
 
 Wykonanie rysunków montażowych, to praca nietrudna. Nabyte doświadczenie przyda się za to bardzo, kiedy będziemy samodzielnie opracowywać rysunki naszych przyszłych, własnych konstrukcji.
 
@@ -215,7 +215,7 @@ Wykonanie rysunku montażowego podzielimy na kilka etapów (rys. 8-14 a, b, i c)
 
 Na zakończenie wrysowujemy obrys przy kadłubowego żebra, biorąc odpowiedni profil z rysunku zamieszczonego na wkładce, ark. 4, gdzie podano go w naturalnej wielkości. Rysunku montażowego górnego obrysu kadłuba nie będziemy wykonywać, ponieważ kadłub jest bardzo prosty i ma wszędzie jednakową szerokość 40 mm.
 
-## Budowa modelu
+# Budowa modelu
 
 Cały model bez specjalnego wysiłku może być wykonany w ciągu 2 tygodni — według następującego programu:
 
@@ -232,7 +232,7 @@ Cały model bez specjalnego wysiłku może być wykonany w ciągu 2 tygodni — 
 * 11 dzień — wykończenie i sprawdzenie gotowego modelu,
 * 12 dzień — pierwszy lot.
 
-### Wykonanie skrzydeł i statecznika
+## Wykonanie skrzydeł i statecznika
 
 Rozpoczynamy od przygotowania kompletu żeberek do skrzydła. W tym celu należy przerysować dokładnie (za pomocą kalki technicznej) właściwy profil, nalepić na sklejkę i wykonać dokładny szablon. Za pomocą tego szablonu obrysowujemy żeberka na sklejce i następnie wycinamy. Wycinamy 22 żeberka ze sklejki 1 mm i 4 ze sklejki 1,5 mm. Żeberka wycinamy z pewnym zapasem (około 1 mm na stronę); z grubszej sklejki włośnicą, a nożyczkami z cieńszej. Można przy tym ułatwić sobie pracę; pociąć sklejkę nożem na cienkie paski i na każdym z nich wrysować po dwa żeberka (rys. 8-16). Wówczas linie wycinania mogą być proste, można użyć zwykłej piłki, a nawet wycinać po kilka żeberek jednocześnie.
 
@@ -274,7 +274,7 @@ Wykończone skrzydło widzimy na rysunku 8-21 (przed oklejeniem partii przy kad�
 
 Wykonanie statecznika poziomego przebiega analogicznie.
 
-### Wykonanie kadłuba
+## Wykonanie kadłuba
 
 Pierwszym etapem jest zmontowanie bocznych kratownic. Przygotowujemy sobie dwie przednie boczne ścianki ze sklejki 1,5 mm, wykonujemy w nich odpowiednie wycięcia na zamocowanie wręg i listewek i montujemy kratownice (łącznie z przednimi ściankami) na desce i rysunku montażowym, pomagając sobie szpilkami, jak przy skrzydłach (rys. 8-22). Aby obie kratownice były identyczne, montuje się je jedna na drugiej na tym samym rysunku. Pożądane jest klejenie klejem szybkoschnącym. Miejsca klejenia należy przekładać papierkami, bo inaczej kratownice mogą się skleić ze sobą. Aby klejenie było mocne, po wyschnięciu kleju należy je jeszcze raz poprawić, wypełniając węzły klejem.
 
@@ -310,7 +310,7 @@ Ostateczne wykończenie kadłuba (patrz rys. 8-14) polega na:
 * zaklejeniu kołeczków na gumki mocujące statecznik (sosna).
 
 
-### Montaż i sprawdzenie konstrukcji
+## Montaż i sprawdzenie konstrukcji
 
 Zasadnicze zespoły modelu są już gotowe — pozostaje jeszcze wykonanie podwozia, zamocowanie silnika, zrobienie zastrzałów i zmontowanie całości.
 
@@ -370,7 +370,7 @@ Tak sprawdzona konstrukcja jest gotowa do pokrycia (rys. 8-34).
 
 Model możemy pokryć zwyczajnym papierem pakowym lub papierem japońskim. Niżej omówimy obydwie metody pokrycia.
 
-### Pokrycie, impregnacja, wykończenie
+## Pokrycie, impregnacja, wykończenie
 
 Pokrywanie zwykłym papierem. Rozpoczynamy od oklejenia skrzydeł i statecznika (rys. 8-35) Używamy do tego celu kazeinowego kleju Certus. który należy rozrobić na kilka godzin wcześniej, łby uzyskał pełną wartość klejącą. Klej nie powinien być zbyt gęsty, ale również i nie wodnisty. Można użyć rozwodnionego kleju Wikol, trzeba jednak pamiętać, że klej ten prędko wysycha i natychmiast prawie skleja papier z drewnem tak, że poprawić już nie można. Kolejność pracy jest następująca:
 * przygotowujemy odpowiednie kawałki papieru, nieco większe niż oklejana powierzchnia,
@@ -433,7 +433,7 @@ Malując WICHERKA nie zapomnijmy o bardzo starannym pomalowaniu wnętrza komory 
 
 Szklenie kabiny przeprowadzamy na gotowym, oklejonym i pomalowanym modelu. Szybko wykonujemy ze zmytych klisz fotograficznych i przyklejamy za pomocą kleju acetonowego.
 
-### Montaż i sprawdzenie modelu
+## Montaż i sprawdzenie modelu
 
 Oklejony i pomalowany model należy zmontować. Przede wszystkim montujemy silnik, ustawiając oś śmigła około 6° w dół i około 1—2° w bok — w stronę obrotów śmigła. Nakrętki mocujące silnik zabezpieczamy przed samoczynnym odkręceniem przez zalanie ich klejem. Mocujemy również zbiornik j łączymy go rureczką z silnikiem.
 
@@ -453,7 +453,7 @@ Dużo uwagi należy poświęcić na właściwy dobór liczby i naciągu gumek wi
 
 W okresie przygotowań dobrze jest również uruchomić i uregulować silnik zamontowany już w modelu, a regulację dobrze zapamiętać, aby nie było już z tym kłopotu przy oblatywaniu.
 
-## Pierwszy lot
+# Pierwszy lot
 
 Doczekaliśmy się więc — WICHEREK czeka na swój pierwszy lot. Powinien on się odbyć na lotnisku. Jeżeli w pobliżu nie ma aeroklubu, musimy sobie sami wyszukać odpowiednie „lotnisko”. Może to być łąka lub pole, które gwarantują przynajmniej kilometr niezadrzewionej przestrzeni. Organizujemy wyprawę... WICHERKA trzeba zapakować, aby się nie uszkodził w czasie transportu. Do tego celu najlepsza byłaby oczywiście specjalna skrzynka, jednak możemy sobie poradzić i bez niej, pakując model tak, jak na rysunku 8-40. Oprócz tego zabieramy ze sobą wszystkie narzędzia i akcesoria silnikowe oraz materiały i narzędzia, które mogą się przydać przy polowej naprawie modelu:
 * klej (możliwie gęsty i szybkoschnący),
@@ -496,7 +496,7 @@ Oto możliwe nieprawidłowości lotu ślizgowego i sposoby ich usunięcia.
 * Model ma tendencję do wznoszenia połączoną z utratą prędkości — w następstwie czego następuje „przepadniecie” (zwalenie się) modelu i przejście do nurkowania (po modelarsku mówi się wówczas, że model jest „przeciągnięty” lub „pompuje”): zapobiec możemy przez ujęcie (ścięcie) podkładki pod krawędzią spływu statecznika poziomego.
 * Model zakręca: zawsze jest to wynik jakiejś niesymetrii (różnicy w kątach nastawienia płatów, zwichrzenia, krzywo zaklejonego statecznika pionowego itp.), niewielkie różnice możemy skorygować klapką na sterze kierunku; większe niedokładności wymagają już domowej przeróbki, dlatego trzeba model dobrze sprawdzać w domu przed wyjściem na lotnisko.
 
-### Regulacja lotu ślizgowego
+## Regulacja lotu ślizgowego
 
 Pierwszy lot silnikowy powinien się odbyć przy możliwie najmniejszych obrotach silnika. Wypuszczamy model z ręki pod wiatr i obserwujemy jego zachowanie się. Lot jest prawidłowy, gdy model wznosi się pod niewielkim kątem, zakręcając lekko w stronę przeciwną do kierunku obrotów śmigła (rys. 8-43).
 
@@ -521,7 +521,7 @@ Po uzyskaniu pomyślnych wyników w lotach z ręki możemy spróbować startu sa
 > 8-45. Regulacja krążenia modelu przez skośne ustawienie statecznika poziomego.
  
 
-## Wersja wodna Wicherka
+# Wersja wodna Wicherka
 
 Przystosowanie modelu do startu i lądowania na wodzie polega na jego impregnacji i uszczelnieniu, aby woda nie miała dostępu do wnętrza kadłuba, skrzydeł i stateczników. Przystosowanie to można rozpocząć już wtedy, kiedy model był jeszcze nie oklejony — przez pomalowanie Cellonem całej konstrukcji (to znaczy żeber, wręg i wszystkich listewek) i zabezpieczenia jej w ten sposób przed wpływem wilgoci.
 
@@ -610,7 +610,7 @@ Dorobienie pływaków nie jest zbyt trudne ani kłopotliwe, radości i dobrej za
 > 9-13. Piękne loty WICHERKA nad jeziorami mazurskimi. Zdjęcia przedstawiają zdalnie kierowaną wersję modelu.
 
 
-## Wicherek Z — wersja zimowa
+# Wicherek Z — wersja zimowa
 
 Przystosowanie modelu do startu z pokrywy śnieżnej polega na wyposażeniu go w specjalne narty. Przeróbka jest bardzo prosta, nie wymaga żadnych zmian modelu, ani nawet podwozia — wystarczy zastąpić dotychczasowe kółka nartami.
 
@@ -659,9 +659,9 @@ Start modelu na uwięzi ze śniegu jest bardzo ciekawy i dostarcza wiele emocji,
 > 9-16. Zasadnicze wymiary oraz wykonanie narty.
  
 
-## Wicherek S — szybowiec
+# Wicherek S — szybowiec
 
-### Konstrukcja i budowa Wicherka S
+## Konstrukcja i budowa Wicherka S
 
 Konstrukcja nie ulega żadnym zmianom, jest identyczna z konstrukcją WICHERKA opisywaną poprzednio. Jako szybowiec WICHEREK S tym tylko różni się od swego brata silnikowego, że nie ma silnika. Zamiast niego, między przednimi bocznymi ściankami kadłuba (które stanowiły dawniej łoże silnikowe), wmontowany jest drewniany czub z pomieszczeniem na balast.
 
@@ -706,13 +706,13 @@ Przygotowania do lotu przeprowadzamy podobnie jak opisane poprzednio dla WICHERK
 
 Jako balast należy stosować ołów, najlepiej myśliwski śrut ołowiany. Można użyć również pociętych kawałków starego kabla ołowianego.
 
-### Oblatywanie Wicherka S
+## Oblatywanie Wicherka S
 
 Oblatywanie szybowca niczym nie różni się od regulacji pierwszych lotów ślizgowych modelu silnikowego. Oblatujemy nad trawą, przy małym wietrze, biegnąc z modelem w ręku. Po wypuszczeniu powinniśmy uzyskać prosty, spokojny lot ślizgowy.
 
 Na początek model powinien być lekko „przypikowany”, co trzeba wyregulować kątem statecznika poziomego. Pamiętać przy tym należy, że zwiększenie kąta w stateczniku (to jest ujęcie podkładek spod krawędzi spływu) powoduje nurkowanie, zmniejszenie zaś kąta (przez dodanie podkładek) daje skutek odwrotny, a w krańcowym przypadku powoduje utratę prędkości i „pompę”. Drobne niedokładności kierunku można wyregulować klapką doklejoną na krawędzi spływu statecznika pionowego.
 
-### Start na holu
+## Start na holu
 
 Będziemy musieli sobie sprawić linkę-hol o długości około 50—100 m. Grubość linki trzeba dobrać do wielkości modelu. Dla najmniejszego WICHERKA wystarczy żyłka o grubości 0,2-0,25 mm, dla WICHERKA 15S 0,3-0,4 mm, a dla największych modeli trzeba zastosować żyłkę o grubości 0,7-0,8 mm.
 
@@ -755,15 +755,15 @@ Najlepszą porą do oblatywania jest wczesny ranek lub wieczór — wtedy jest n
 
  
 
-## Modernizacja Wicherka
+# Modernizacja Wicherka
 
 Jak już wspomniano, WICHEREK może być ulepszany i modernizowany w wielu kierunkach. Zasadniczy kierunek tych zmian to przede wszystkim rozszerzenie zastosowań modelu, zwiększenie możliwości treningowych zarówno w lotach na uwięzi, jak i zdalnie kierowanych oraz przygotowania do pierwszych startów zawodniczych, zwłaszcza w zdalnym kierowaniu. Poniżej podaję krótki zarys niektórych możliwości w tym zakresie.
 
-### Podstawy projektowania
+## Podstawy projektowania
 
 Modelarstwo lotnicze jest bardzo rozpowszechnione i modelarze z dużym powodzeniem projektują i budują wiele udanych konstrukcji. Ponieważ studiowanie teorii i dokonywanie skomplikowanych obliczeń wymaga dużej wiedzy i wprawy, nasze metody projektowania oprzemy na sprawdzonych i gwarantujących powodzenie proporcjach, które zostały dobrane na podstawie prób z wieloma dobrze latającymi modelami, przede wszystkim na podstawie badań udanych wersji WICHERKA.
 
-### Zasadnicze proporcje projektowe
+## Zasadnicze proporcje projektowe
 
 Na rysunku 12-1 są podane wyjściowe proporcje wszystkich części płatowca, niezbędne do sporządzenia dobrego projektu.
 
@@ -794,7 +794,7 @@ Przy ustalaniu proporcji przyjęto następujące założenia i oznaczenia:
 
 Przy projektowaniu modelu wszystkie wymienione wymagania muszą być spełnione. Wymiary poszczególnych części modelu ustalamy wg proporcji podanych na rysunku 12-1.
 
-### Profile
+## Profile
 
 Wiemy już, że siła nośna skrzydła i statecznika poziomego zależy w znacznym stopniu od zastosowania odpowiedniego profilu. Dla zwykłych szkolno treningowych zastosowań wystarczą sprawdzone w WICHERKU bardzo dobre, a przy tym proste i łatwe do wykonania profile typu R 310 w skrzydle i R 308 w stateczniku poziomym. Długość profilu równa jest cięciwie skrzydła l lub statecznika l h i może być rozmaita, zależnie od tego, jaki rozmiar modelu wybierzemy (tabl. 12.1). Musimy więc opanować sztukę wykreślania profili o różnej długości. Zabieg jest bardzo prosty i rysunek 12-2 wyjaśnia go całkowicie.
 
@@ -816,7 +816,7 @@ Projektując indywidualnie, w przypadku gdy chcemy rozszerzyć zakres zastosowan
 > 12-3. Sposób wykreślania profilu symetrycznego typu R.
 
 
-### Sylwetka modelu
+## Sylwetka modelu
 
 Czy tylko taki model, jak na rysunku 12-1 będzie dobrze latał? Niekoniecznie. Zachowując podane proporcje można sobie pozwolić na dość znaczną modyfikację zewnętrznego wyglądu modelu. Kilka spośród wielu możliwości pokazuje rysunek 12-4.
 
@@ -831,7 +831,7 @@ Modyfikacja przedstawiona na rysunku 12-4b polega na oprofilowaniu silnika, któ
 
 Na rysunku 12-4c zmiany są posunięte jeszcze dalej. Model został wyposażony w trójkołowe podwozie, co spowodowało, że tył modelu jest uniesiony teraz do góry. Umożliwiło to zastosowanie podwójnych stateczników pionowych, umieszczonych na końcach statecznika poziomego. Oczywiście, suma powierzchni obu stateczników musi być równa powierzchni statecznika poprzedniego. Na rysunku widoczna jest również modyfikacja sylwetki kadłuba — wydłużono kabinę, a przód modelu jest teraz spłaszczony, dzięki czemu silnik zamontowano w pozycji bocznej. Głowica cylindra wystaje z boku kadłuba, co znacznie ułatwia regulację. Sylwetka modelu na rysunku 12-4d jest stylizowana na wzór nowoczesnych samolotów o napędzie turbinowo-odrzutowym. Model ma charakterystyczne oprofilowanie przodu kadłuba i statecznik poziomy zamocowany nad kadłubem. Wszystkie przeróbki podstawowego modelu przedstawione na rysunku nie zostały jednak dokonane dowolnie. Patrząc uważnie dostrzeżemy, że ogólne proporcje — cięciwa skrzydła i statecznika, ich wzajemna odległość, kąty nastawienia, położenie środka ciężkości, powierzchnie statecznika pionowego — wszędzie pozostały bez zmian.
 
-### Tworzenie nowych wersji
+## Tworzenie nowych wersji
 
 Zarówno w miniaturowym, jak i prawdziwym lotnictwie podstawowa konstrukcja jest tylko punktem wyjścia do dalszych zmian i ulepszeń. Ciągła modernizacja modelu prowadzi do coraz to nowych i doskonalszych wersji, przystosowanych do różnych zadań. Modernizując model nie musimy się koniecznie ograniczać do zmian sylwetki, ale możemy tworzyć nowe wersje przystosowane do lotu szybowcowego, na uwięzi i do zdalnego sterowania. Możemy nawet zmieniać układ modelu. Poniżej podany jest krótki opis tych możliwości:
 
@@ -908,7 +908,7 @@ Wersja ta nadaje się szczególnie dobrze do zastosowania pływaków, a ponadto 
 > a — widok z boku, b — widok z góry, c — widok z przodu.
  
 
-## Plany konstrukcyjne Wicherka
+# Plany konstrukcyjne Wicherka
 
 > [Wicherek 10](https://github.com/KrzysztofMadel/Wicherek/blob/main/Images/wicherek_10.png)
 

@@ -728,7 +728,7 @@ Teraz już wszystko jest w porządku. Dajemy znak pomocnikowi i rozpoczynamy sta
 
 Jak szybko i jak długo należy biec przy wypuszczeniu? Zależy to wyłącznie od szybkości wiatru i ciężaru (obciążenia) modelu — przy silnym wietrze wystarczy (stojąc) otworzyć rękę aby model wystartował w ciszy trzeba się trochę rozpędzić. W momencie wypuszczenia nie trzeba modelu ani popychać, ani wyrzucać do góry. Wystarczy zwolnić uchwyt dłoni, a nawet można lekko pociągnąć model w dół. Pomocnik powinien uważać aby nie biec szybciej od holującego i nie zwolnić naciągu holu gdyż spowoduje to wyczerpanie się modelu zaraz po starcie. Przebieg holowania (rys. 9-28) można podzielić na trzy zasadnicze fazy, zakładając, że holowanie odbywa się podczas małego wiatru lub bezwietrznej pogody.
 
-![](https://github.com/KrzysztofMadel/Wicherek/blob/main/Images/Images/009_28.png)
+![](https://github.com/KrzysztofMadel/Wicherek/blob/main/Images/09_28.png)
 
 > 9-28. Klasyczny przebieg holowania modelu szybowca.
 

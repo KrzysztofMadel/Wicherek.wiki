@@ -908,7 +908,7 @@ Wersja ta nadaje się szczególnie dobrze do zastosowania pływaków, a ponadto 
 > a — widok z boku, b — widok z góry, c — widok z przodu.
  
 
-### Plany konstrukcyjne Wicherka
+## Plany konstrukcyjne Wicherka
 
 > [Wicherek 10](https://github.com/KrzysztofMadel/Wicherek/blob/main/Images/wicherek_10.png)
 
